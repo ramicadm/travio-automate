@@ -1,1296 +1,774 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Travio Creative — We build the path. You run the business.</title>
-  <meta name="description" content="Travio Creative helps small businesses look great online, automate the boring stuff, and grow — without the agency price tag." />
-  <meta name="google-site-verification" content="VUlEJpTylD8LiJUwpf7H-PX-zs3W8frE9ARk8SOud1A" />
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MK6TK8YXFR"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-MK6TK8YXFR');
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,600;12..96,700;12..96,800&family=Crimson+Pro:ital,wght@0,300;0,400;1,300;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --gold: #C8882A;
-      --gold-light: #E0A84A;
-      --gold-pale: #F0D9A8;
-      --gold-glow: rgba(200,136,42,0.12);
-      --cream: #FAF6EE;
-      --off-white: #F7F2E8;
-      --charcoal: #1E1A14;
-      --charcoal-soft: #2C2618;
-      --warm-grey: #8C7E6A;
-      --warm-grey-light: #BFB49F;
-      --warm-grey-pale: #E8E0D0;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Work Sans', sans-serif;
-      background: var(--cream);
-      color: var(--charcoal);
-      overflow-x: hidden;
-    }
-
-
-
-    /* ── NAV ── */
-    nav {
-      position: static;
-      padding: 1rem 4rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid var(--warm-grey-pale);
-    }
-
-    .nav-logo {
-      font-family: 'Bricolage Grotesque', sans-serif;
-      font-weight: 800;
-      font-size: 1.2rem;
-      letter-spacing: -0.03em;
-      color: var(--charcoal);
-      text-decoration: none;
-    }
-    .nav-logo em { font-style: normal; color: var(--gold); }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 2.5rem;
-      list-style: none;
-    }
-    .nav-links a {
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--charcoal);
-      letter-spacing: 0.01em;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--gold); }
-    .nav-links .cta-link {
-      background: var(--charcoal);
-      color: var(--cream) !important;
-      padding: 0.55rem 1.4rem;
-      border-radius: 100px;
-      font-weight: 500 !important;
-      transition: background 0.2s !important;
-    }
-    .nav-links .cta-link:hover { background: var(--gold) !important; }
-
-    /* ── HERO ── */
-    #hero {
-      min-height: calc(100vh - 65px);
-      display: grid;
-      grid-template-columns: 5fr 7fr;
-      align-items: center;
-      padding: 1rem 4rem 3rem;
-      gap: 2rem;
-      position: relative;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-left { position: relative; z-index: 1; padding-top: 1rem; }
-
-    .hero-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: var(--off-white);
-      border: 1px solid var(--warm-grey-pale);
-      border-radius: 100px;
-      padding: 0.35rem 0.9rem;
-      font-size: 0.75rem;
-      font-weight: 500;
-      color: var(--warm-grey);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      margin-bottom: 2rem;
-    }
-    .hero-tag-dot {
-      width: 6px; height: 6px;
-      background: var(--gold);
-      border-radius: 50%;
-      animation: pulse 2s ease infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(0.7); }
-    }
-
-    .hero-headline {
-      font-family: 'Bricolage Grotesque', sans-serif;
-      font-weight: 800;
-      font-size: clamp(3rem, 6vw, 5.8rem);
-      line-height: 0.95;
-      letter-spacing: -0.04em;
-      color: var(--charcoal);
-    }
-    .hero-headline .line-gold { color: var(--gold); }
-    .hero-headline .line-serif {
-      font-family: 'Crimson Pro', serif;
-      font-style: italic;
-      font-weight: 300;
-      font-size: 1.1em;
-    }
-
-    .hero-body {
-      margin-top: 1.75rem;
-      font-size: 1.1rem;
-      color: #5C5144;
-      line-height: 1.7;
-      font-weight: 400;
-      max-width: 42ch;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 1rem;
-      margin-top: 2.5rem;
-    }
-
-    .btn-gold {
-      background: var(--gold);
-      color: white;
-      text-decoration: none;
-      padding: 0.9rem 2.2rem;
-      border-radius: 100px;
-      font-weight: 500;
-      font-size: 0.9rem;
-      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
-      display: inline-block;
-    }
-    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(200,136,42,0.3); }
-
-    .btn-outline {
-      border: 1.5px solid var(--warm-grey-pale);
-      color: var(--charcoal);
-      text-decoration: none;
-      padding: 0.9rem 2.2rem;
-      border-radius: 100px;
-      font-weight: 400;
-      font-size: 0.9rem;
-      transition: border-color 0.2s, transform 0.2s;
-      display: inline-block;
-    }
-    .btn-outline:hover { border-color: var(--gold); transform: translateY(-2px); }
-
-    .hero-stats {
-      display: flex;
-      gap: 2.5rem;
-      margin-top: 2rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--warm-grey-pale);
-    }
-    .stat-num {
-      font-family: 'Bricolage Grotesque', sans-serif;
-      font-weight: 800;
-      font-size: 2rem;
-      color: var(--charcoal);
-      letter-spacing: -0.03em;
-      line-height: 1;
-    }
-    .stat-label { font-size: 0.7rem; color: var(--warm-grey); margin-bottom: 0.3rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
-
-    /* Hero Right */
-    .hero-right {
-      position: relative;
-      height: 580px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    /* hero elements visible by default */
-
-    .hero-dots { display: none; }
-
-    /* ── COLLAGE ── */
-    .hero-collage {
-      position: relative;
-      width: 560px;
-      height: 560px;
-    }
-
-    /* Staggered float animations */
-    @keyframes floatA { 0%,100%{transform:rotate(-6deg) translateY(0px);} 50%{transform:rotate(-6deg) translateY(-10px);} }
-    @keyframes floatB { 0%,100%{transform:rotate(5deg) translateY(0px);} 50%{transform:rotate(5deg) translateY(-14px);} }
-    @keyframes floatC { 0%,100%{transform:translateX(-50%) translateY(0px);} 50%{transform:translateX(-50%) translateY(-8px);} }
-    @keyframes floatD { 0%,100%{transform:rotate(3deg) translateY(0px);} 50%{transform:rotate(3deg) translateY(-12px);} }
-    @keyframes pulseGlow { 0%,100%{opacity:0.5;} 50%{opacity:1;} }
-    @keyframes shimmer { 0%{background-position:-200% center;} 100%{background-position:200% center;} }
-    @keyframes typingDot { 0%,80%,100%{opacity:0.2;transform:scale(0.8);} 40%{opacity:1;transform:scale(1);} }
-
-    .collage-card {
-      position: absolute;
-      border-radius: 22px;
-      overflow: hidden;
-      display: flex; flex-direction: column; justify-content: flex-end;
-      padding: 1.4rem 1.5rem;
-      transition: filter 0.3s ease, z-index 0s;
-    }
-    .collage-card:hover { filter: brightness(1.08); }
-
-    /* ── CARD 1: Ember & Grain ── */
-    .cc-ember {
-      width: 225px; height: 280px;
-      background: radial-gradient(ellipse at 60% 30%, #E8C090 0%, #C8884A 30%, #8A4A18 65%, #4A2008 100%);
-      top: 20px; left: 5px;
-      z-index: 1;
-      animation: floatA 6s ease-in-out infinite;
-      box-shadow: 0 30px 80px rgba(74,32,8,0.4), 0 0 0 1px rgba(255,255,255,0.08) inset;
-    }
-    /* Bokeh glow inside ember */
-    .cc-ember::before {
-      content:''; position:absolute; width:130px; height:130px;
-      background: radial-gradient(circle, rgba(255,220,160,0.35) 0%, transparent 70%);
-      top:10px; right:10px; border-radius:50%; pointer-events:none;
-    }
-    /* Noise texture overlay */
-    .cc-ember::after {
-      content:''; position:absolute; inset:0;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
-      opacity:0.4; pointer-events:none;
-    }
-    /* Mini menu UI inside ember card */
-    .ember-menu { position:absolute; top:1.1rem; left:1.2rem; right:1.2rem; }
-    .ember-menu-row { display:flex; align-items:center; justify-content:space-between; padding:0.35rem 0; border-bottom:1px solid rgba(255,255,255,0.1); }
-    .ember-menu-row:last-child { border-bottom:none; }
-    .ember-menu-item { font-size:0.62rem; color:rgba(255,255,255,0.75); font-weight:500; }
-    .ember-menu-price { font-size:0.62rem; color:rgba(255,220,140,0.9); font-weight:700; }
-    .ember-menu-dot { width:5px; height:5px; border-radius:50%; background:rgba(255,200,100,0.5); }
-
-    /* ── CARD 2: Maison Féroce ── */
-    .cc-feroce {
-      width: 215px; height: 265px;
-      background: radial-gradient(ellipse at 55% 35%, #FF8FAA 0%, #E8204A 30%, #7A001A 68%, #1E0008 100%);
-      top: 5px; right: 5px;
-      z-index: 2;
-      animation: floatB 7.5s ease-in-out infinite;
-      box-shadow: 0 30px 80px rgba(120,0,26,0.5), 0 0 0 1px rgba(255,100,120,0.15) inset;
-    }
-    .cc-feroce::before {
-      content:''; position:absolute; width:120px; height:120px;
-      background: radial-gradient(circle, rgba(255,160,180,0.3) 0%, transparent 70%);
-      top:5px; left:15px; border-radius:50%; pointer-events:none;
-    }
-    /* Booking form UI */
-    .feroce-form { position:absolute; top:1rem; left:1.2rem; right:1.2rem; }
-    .feroce-label { font-size:0.52rem; color:rgba(255,255,255,0.4); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.25rem; }
-    .feroce-input { background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.15); border-radius:6px; padding:0.3rem 0.5rem; font-size:0.6rem; color:rgba(255,255,255,0.8); margin-bottom:0.5rem; backdrop-filter:blur(4px); }
-    .feroce-slots { display:flex; gap:0.3rem; margin-bottom:0.5rem; }
-    .feroce-slot { flex:1; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.12); border-radius:5px; padding:0.28rem 0; text-align:center; font-size:0.55rem; color:rgba(255,255,255,0.55); }
-    .feroce-slot.active { background:rgba(255,255,255,0.2); border-color:rgba(255,255,255,0.4); color:white; font-weight:700; }
-    .feroce-btn { width:100%; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.25); border-radius:6px; padding:0.32rem; text-align:center; font-size:0.58rem; color:white; font-weight:700; letter-spacing:0.05em; backdrop-filter:blur(8px); }
-
-    /* ── CARD 3: Crestline Portal (hero) ── */
-    .cc-crestline {
-      width: 270px; height: 335px;
-      background: linear-gradient(155deg, #0A1628 0%, #112240 45%, #0D1B35 100%);
-      bottom: 5px; left: 50%;
-      transform: translateX(-50%);
-      z-index: 3;
-      animation: floatC 8s ease-in-out infinite;
-      box-shadow: 0 40px 100px rgba(10,22,40,0.6), 0 0 0 1px rgba(232,117,10,0.2) inset, 0 0 60px rgba(232,117,10,0.06);
-      border: 1px solid rgba(232,117,10,0.2);
-    }
-    .cc-crestline:hover { filter: brightness(1.08); }
-    .cc-crestline::after {
-      content:''; position:absolute; bottom:0; left:0; right:0; height:2px;
-      background: linear-gradient(90deg, transparent, #E8750A 40%, #F5A623 60%, transparent);
-      animation: pulseGlow 2.5s ease-in-out infinite;
-    }
-    /* Dashboard UI interior */
-    .crestline-ui { position:absolute; top:1rem; left:1.2rem; right:1.2rem; }
-    .crestline-topbar { display:flex; align-items:center; justify-content:space-between; margin-bottom:0.75rem; }
-    .crestline-avatar-row { display:flex; gap:0.3rem; }
-    .crestline-avatar { width:18px; height:18px; border-radius:50%; border:1.5px solid rgba(232,117,10,0.4); }
-    .crestline-status { font-size:0.52rem; color:#F5A623; background:rgba(232,117,10,0.12); border:1px solid rgba(232,117,10,0.25); padding:0.15rem 0.45rem; border-radius:100px; font-weight:700; letter-spacing:0.06em; }
-    .crestline-stat-row { display:grid; grid-template-columns:1fr 1fr; gap:0.4rem; margin-bottom:0.6rem; }
-    .crestline-stat { background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.07); border-radius:8px; padding:0.45rem 0.5rem; }
-    .crestline-stat-num { font-family:'Bricolage Grotesque',sans-serif; font-size:1rem; font-weight:800; color:white; letter-spacing:-0.03em; line-height:1; }
-    .crestline-stat-lbl { font-size:0.48rem; color:rgba(255,255,255,0.35); text-transform:uppercase; letter-spacing:0.08em; margin-top:0.15rem; }
-    .crestline-bars { display:flex; flex-direction:column; gap:0.4rem; }
-    .crestline-bar-row { display:flex; align-items:center; gap:0.5rem; }
-    .crestline-bar-label { font-size:0.52rem; color:rgba(255,255,255,0.4); width:55px; flex-shrink:0; }
-    .crestline-bar-track { flex:1; height:4px; background:rgba(255,255,255,0.06); border-radius:100px; overflow:hidden; }
-    .crestline-bar-fill { height:100%; border-radius:100px; background:linear-gradient(90deg,#E8750A,#F5C842); }
-
-    /* ── CARD 4: AI Automation ── */
-    .cc-ai {
-      width: 168px; height: 120px;
-      background: rgba(30,26,20,0.75);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      top: 175px; right: 12px;
-      z-index: 4;
-      border: 1px solid rgba(200,136,42,0.25);
-      animation: floatD 5.5s ease-in-out infinite;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.4), 0 0 0 1px rgba(200,136,42,0.1) inset;
-    }
-    /* Shimmer line */
-    .cc-ai::before {
-      content:''; position:absolute; top:0; left:0; right:0; height:1px;
-      background: linear-gradient(90deg, transparent, rgba(200,136,42,0.6), transparent);
-      background-size:200% 100%;
-      animation: shimmer 2.5s linear infinite;
-    }
-    /* AI typing dots */
-    .ai-typing { display:flex; gap:3px; margin-top:0.5rem; align-items:center; }
-    .ai-dot { width:5px; height:5px; border-radius:50%; background:var(--gold); }
-    .ai-dot:nth-child(1) { animation: typingDot 1.2s ease-in-out infinite 0s; }
-    .ai-dot:nth-child(2) { animation: typingDot 1.2s ease-in-out infinite 0.2s; }
-    .ai-dot:nth-child(3) { animation: typingDot 1.2s ease-in-out infinite 0.4s; }
-
-    .collage-card-label {
-      font-size: 0.58rem; font-weight: 700; letter-spacing: 0.1em;
-      text-transform: uppercase; color: rgba(255,255,255,0.4);
-      margin-bottom: 0.25rem; position:relative; z-index:1;
-    }
-    .collage-card-name {
-      font-family: 'Bricolage Grotesque', sans-serif;
-      font-weight: 700; font-size: 1rem; color: white;
-      letter-spacing: -0.02em; line-height: 1.2; position:relative; z-index:1;
-    }
-    .collage-card-tag {
-      display: inline-block; margin-top: 0.5rem;
-      font-size: 0.55rem; font-weight: 700; letter-spacing: 0.08em;
-      text-transform: uppercase; padding: 0.2rem 0.6rem;
-      border-radius: 100px; position:relative; z-index:1;
-    }
-    .tag-amber { background: rgba(200,136,42,0.2); color: #F5C842; border: 1px solid rgba(200,136,42,0.35); }
-    .tag-pink  { background: rgba(255,45,85,0.2);  color: #FF8FAA; border: 1px solid rgba(255,45,85,0.35); }
-    .tag-blue  { background: rgba(232,117,10,0.15); color: #F5A623; border: 1px solid rgba(232,117,10,0.35); }
-    .tag-white { background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.6); border: 1px solid rgba(255,255,255,0.12); }
-
-    /* AI card specific */
-    .ai-card-inner { width:100%; position:relative; z-index:1; }
-    .ai-bar-row { display:flex; flex-direction:column; gap:0.3rem; margin-top:0.4rem; }
-    .ai-bar { height:3px; background:rgba(255,255,255,0.06); border-radius:100px; overflow:hidden; }
-    .ai-bar-fill { height:100%; border-radius:100px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); }
-
-    /* Crestline progress */
-    .cc-progress { margin-top:0.6rem; position:relative; z-index:1; }
-    .cc-progress-track { height:3px; background:rgba(255,255,255,0.08); border-radius:100px; margin-top:0.3rem; }
-    .cc-progress-fill { height:100%; width:78%; background:linear-gradient(90deg,#E8750A,#F5C842); border-radius:100px; }
-    .cc-progress-label { font-size:0.55rem; color:rgba(255,255,255,0.3); display:flex; justify-content:space-between; }
-
-
-    /* Dot grid hero background */
-    .hero-dot-grid {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 320px;
-      height: 420px;
-      opacity: 0.18;
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Glow orb behind collage */
-    .collage-glow {
-      position: absolute;
-      width: 300px; height: 300px;
-      background: radial-gradient(circle, rgba(200,136,42,0.08) 0%, transparent 65%);
-      top: 50%; left: 50%; transform: translate(-50%, -50%);
-      border-radius: 50%; pointer-events: none;
-    }
-
-    .accent-num { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 2.2rem; color: white; letter-spacing: -0.04em; line-height: 1; }
-    .accent-label { font-size: 0.72rem; color: rgba(255,255,255,0.8); margin-top: 0.25rem; font-weight: 400; line-height: 1.3; }
-
-    /* ── MARQUEE ── */
-    .marquee-wrap { background: var(--charcoal); padding: 1rem 0; overflow: hidden; }
-    .marquee-track { display: flex; animation: marquee 22s linear infinite; width: max-content; }
-    .marquee-item {
-      display: flex; align-items: center; gap: 1.5rem; padding: 0 2rem;
-      white-space: nowrap;
-      font-family: 'Bricolage Grotesque', sans-serif;
-      font-weight: 600; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
-      color: var(--warm-grey);
-    }
-    .marquee-item strong { color: var(--gold); }
-    .marquee-sep { width: 4px; height: 4px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
-    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
-    /* ── SECTIONS ── */
-    .section { padding: 4.5rem 4rem; }
-
-    .section-eyebrow {
-      font-family: 'Work Sans', sans-serif;
-      font-style: normal; font-size: 0.7rem; color: var(--gold);
-      margin-bottom: 0.75rem; display: block;
-      font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em;
-    }
-    .section-heading {
-      font-family: 'Bricolage Grotesque', sans-serif;
-      font-weight: 800; font-size: clamp(2rem, 3.8vw, 3.2rem);
-      letter-spacing: -0.04em; color: #1E1A14; line-height: 0.98;
-    }
-    .section-body { font-size: 1rem; color: #5C5144; line-height: 1.75; font-weight: 400; max-width: 52ch; margin-top: 1rem; }
-
-    /* ── PORTFOLIO ── */
-    #portfolio { background: var(--cream); }
-
-    .portfolio-header {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      margin-bottom: 3rem;
-      gap: 0.75rem;
-    }
-    .portfolio-header .section-body {
-      font-size: 1.05rem;
-      max-width: 60ch;
-    }
-
-    .portfolio-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.25rem;
-    }
-
-    .portfolio-card {
-      background: white;
-      border-radius: 18px;
-      border: 1px solid rgba(200,136,42,0.12);
-      overflow: hidden;
-      transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
-      box-shadow: 0 2px 16px rgba(30,26,20,0.06);
-      text-decoration: none;
-      display: block;
-      color: inherit;
-    }
-    .portfolio-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 60px rgba(30,26,20,0.11);
-      border-color: rgba(200,136,42,0.3);
-    }
-    .portfolio-card-thumb {
-      width: 100%;
-      aspect-ratio: 16/10;
-      position: relative;
-      overflow: hidden;
-    }
-    .portfolio-card-thumb-inner {
-      position: absolute; inset: 0;
-      transition: transform 0.5s ease;
-    }
-    .portfolio-card:hover .portfolio-card-thumb-inner { transform: scale(1.04); }
-
-    .thumb-ember {
-      background: radial-gradient(ellipse at 65% 35%, #D4B090 0%, #C09060 25%, #96602A 60%, #5C3010 100%);
-      display: flex; align-items: center; justify-content: center;
-    }
-    .thumb-ember-text {
-      font-family: 'Crimson Pro', serif; font-style: italic;
-      font-size: 2.2rem; color: rgba(255,255,255,0.28); letter-spacing: -0.01em;
-    }
-    .thumb-feroce {
-      background: radial-gradient(ellipse at 60% 40%, #FF6B8A 0%, #FF2D55 35%, #8B0020 75%, #2A0008 100%);
-      display: flex; align-items: center; justify-content: center;
-    }
-    .thumb-feroce-text {
-      font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800;
-      font-size: 1.4rem; color: rgba(255,255,255,0.25); letter-spacing: 0.1em; text-transform: uppercase;
-    }
-    .thumb-coming {
-      background: var(--off-white);
-      display: flex; align-items: center; justify-content: center;
-    }
-    .thumb-coming-label {
-      font-size: 0.7rem; font-weight: 600; letter-spacing: 0.14em;
-      text-transform: uppercase; color: var(--warm-grey-light);
-    }
-    .thumb-crestline {
-      background: linear-gradient(135deg, #0D1B2A 0%, #1A2F45 50%, #0F2233 100%) !important;
-      display: flex !important; align-items: center !important; justify-content: center !important;
-      position: absolute; inset: 0; overflow: hidden;
-    }
-    .thumb-crestline::before {
-      content: '';
-      position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
-      background: linear-gradient(90deg, #E8750A, #F5A623);
-    }
-    .thumb-crestline::after {
-      content: '';
-      position: absolute; top: -40px; right: -40px;
-      width: 120px; height: 120px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(232,117,10,0.18) 0%, transparent 70%);
-    }
-    .thumb-crestline-inner {
-      position: relative; z-index: 1; text-align: center;
-    }
-    .thumb-crestline-label {
-      font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800;
-      font-size: 1.1rem; color: rgba(255,255,255,0.22); letter-spacing: 0.08em; text-transform: uppercase;
-      display: block;
-    }
-    .thumb-crestline-tag {
-      display: inline-block; margin-top: 0.5rem;
-      background: rgba(232,117,10,0.2); border: 1px solid rgba(232,117,10,0.4);
-      color: #F5A623; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em;
-      text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 100px;
-    }
-
-    /* ── FEATURED PROJECT ── */
-    .featured-project {
-      margin-top: 2.5rem;
-      background: var(--charcoal);
-      border-radius: 24px;
-      overflow: hidden;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      min-height: 340px;
-      border: 1px solid rgba(255,255,255,0.06);
-      box-shadow: 0 24px 64px rgba(30,26,20,0.18);
-    }
-    .featured-project-content {
-      padding: 3rem 3.5rem;
-      display: flex; flex-direction: column; justify-content: center;
-    }
-    .featured-label {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      background: rgba(232,117,10,0.15); border: 1px solid rgba(232,117,10,0.3);
-      color: #F5A623; font-size: 0.62rem; font-weight: 700;
-      letter-spacing: 0.12em; text-transform: uppercase;
-      padding: 0.3rem 0.85rem; border-radius: 100px; margin-bottom: 1.5rem;
-      width: fit-content;
-    }
-    .featured-label-dot { width: 5px; height: 5px; background: #F5A623; border-radius: 50%; }
-    .featured-title {
-      font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800;
-      font-size: clamp(1.6rem, 2.8vw, 2.4rem); color: white;
-      letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 1rem;
-    }
-    .featured-desc {
-      font-size: 0.9rem; color: rgba(255,255,255,0.55); line-height: 1.7;
-      max-width: 40ch; margin-bottom: 2rem;
-    }
-    .featured-chips {
-      display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem;
-    }
-    .featured-chip {
-      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1);
-      color: rgba(255,255,255,0.55); font-size: 0.7rem; font-weight: 500;
-      padding: 0.3rem 0.75rem; border-radius: 100px; letter-spacing: 0.04em;
-    }
-    .featured-cta {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      background: #E8750A; color: white;
-      padding: 0.8rem 1.75rem; border-radius: 100px;
-      font-weight: 600; font-size: 0.85rem; text-decoration: none;
-      transition: background 0.2s, transform 0.2s;
-      width: fit-content;
-    }
-    .featured-cta:hover { background: #F5A623; transform: translateY(-2px); }
-    .featured-project-visual {
-      background: linear-gradient(135deg, #0D1B2A 0%, #152638 60%, #0A1520 100%);
-      position: relative; overflow: hidden;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .featured-project-visual::before {
-      content: ''; position: absolute;
-      width: 300px; height: 300px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(232,117,10,0.15) 0%, transparent 65%);
-      top: -80px; right: -80px;
-    }
-    .featured-project-visual::after {
-      content: ''; position: absolute;
-      bottom: 0; left: 0; right: 0; height: 3px;
-      background: linear-gradient(90deg, transparent, #E8750A, transparent);
-    }
-    .featured-mock {
-      position: relative; z-index: 1;
-      width: 88%; max-width: 360px;
-      background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 14px; padding: 1.5rem;
-      backdrop-filter: blur(8px);
-    }
-    .mock-topbar {
-      display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.25rem;
-      padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.08);
-    }
-    .mock-dot { width: 7px; height: 7px; border-radius: 50%; }
-    .mock-title { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 0.8rem; color: rgba(255,255,255,0.7); margin-left: 0.25rem; }
-    .mock-badge { margin-left: auto; background: rgba(232,117,10,0.2); border: 1px solid rgba(232,117,10,0.35); color: #F5A623; font-size: 0.58rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 100px; }
-    .mock-stat-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 0.6rem; margin-bottom: 1rem; }
-    .mock-stat { background: rgba(255,255,255,0.05); border-radius: 8px; padding: 0.6rem 0.5rem; text-align: center; }
-    .mock-stat-val { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 1rem; color: white; }
-    .mock-stat-lbl { font-size: 0.55rem; color: rgba(255,255,255,0.35); text-transform: uppercase; letter-spacing: 0.07em; margin-top: 0.1rem; }
-    .mock-bar-row { display: flex; flex-direction: column; gap: 0.5rem; }
-    .mock-bar-label { font-size: 0.6rem; color: rgba(255,255,255,0.4); display: flex; justify-content: space-between; }
-    .mock-bar-track { height: 5px; background: rgba(255,255,255,0.08); border-radius: 100px; overflow: hidden; }
-    .mock-bar-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, #E8750A, #F5A623); }
-
-    @media (max-width: 1024px) { .featured-project { grid-template-columns: 1fr; } .featured-project-visual { min-height: 260px; } }
-    @media (max-width: 680px) { .featured-project-content { padding: 2rem 1.75rem; } }
-
-    .portfolio-card-body { padding: 1.5rem 1.75rem 1.75rem; }
-
-    .portfolio-card-tag {
-      display: inline-block; background: var(--gold-pale); color: var(--gold);
-      font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em;
-      text-transform: uppercase; padding: 0.25rem 0.7rem;
-      border-radius: 100px; margin-bottom: 0.85rem;
-    }
-    .portfolio-card-tag.coming { background: var(--off-white); color: var(--warm-grey-light); }
-
-    .portfolio-card-name {
-      font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700;
-      font-size: 1.1rem; color: var(--charcoal); letter-spacing: -0.02em; margin-bottom: 0.4rem;
-    }
-    .portfolio-card-desc { font-size: 0.83rem; color: #5C5144; line-height: 1.6; }
-
-    .portfolio-card-footer {
-      display: flex; justify-content: space-between; align-items: center;
-      margin-top: 1.25rem; padding-top: 1.25rem;
-      border-top: 1px solid var(--warm-grey-pale);
-    }
-    .portfolio-card-meta { font-size: 0.72rem; color: var(--warm-grey); }
-    .portfolio-card-arrow { font-size: 0.8rem; color: var(--gold); font-weight: 600; transition: transform 0.2s; }
-    .portfolio-card:hover .portfolio-card-arrow { transform: translateX(4px); }
-    .portfolio-card.locked .portfolio-card-arrow { color: var(--warm-grey-light); }
-
-    @media (max-width: 1024px) { .portfolio-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 680px)  { .portfolio-grid { grid-template-columns: 1fr; } }
-
-    /* ── SERVICES ── */
-    #services { background: #E8E2D4; }
-
-    .services-header { display: flex; flex-direction: column; align-items: flex-start; margin-bottom: 2rem; gap: 0.75rem; opacity: 1 !important; transform: none !important; }
-    .services-header .section-body { font-size: 1.05rem; max-width: 60ch; }
-
-    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
-
-    .service-card {
-      background: #FDFAF4;
-      border-radius: 18px; padding: 2rem 1.75rem;
-      border: 1px solid rgba(200,136,42,0.2);
-      transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
-      position: relative; overflow: hidden;
-      box-shadow: 0 2px 16px rgba(30,26,20,0.07);
-    }
-    .service-card::after {
-      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
-      background: linear-gradient(90deg, var(--gold), var(--gold-light));
-      transform: scaleX(0); transform-origin: left; transition: transform 0.35s ease;
-    }
-    .service-card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(30,26,20,0.1); border-color: rgba(200,136,42,0.2); }
-    .service-card:hover::after { transform: scaleX(1); }
-
-    .service-icon-wrap {
-      width: 44px; height: 44px; background: var(--off-white); border-radius: 12px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.3rem; margin-bottom: 1.5rem; transition: background 0.2s;
-    }
-    .service-card:hover .service-icon-wrap { background: var(--gold-pale); }
-
-    .service-name { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 1.05rem; color: var(--charcoal); margin-bottom: 0.5rem; letter-spacing: -0.02em; }
-    .service-desc { font-size: 0.875rem; color: #5C5144; line-height: 1.65; font-weight: 400; }
-    .service-price { margin-top: 1.5rem; font-size: 0.78rem; font-weight: 700; color: var(--gold); letter-spacing: 0.05em; text-transform: uppercase; }
-    .service-features { list-style: none; margin-top: 1rem; display: flex; flex-direction: column; gap: 0.4rem; }
-    .service-features li { font-size: 0.8rem; color: #5C5144; display: flex; align-items: flex-start; gap: 0.5rem; font-weight: 400; line-height: 1.4; }
-    .service-features li::before { content: '→'; color: var(--gold); font-size: 0.75rem; flex-shrink: 0; margin-top: 0.05rem; }
-    .step-highlights { list-style: none; margin-top: 1rem; display: flex; flex-direction: column; gap: 0.35rem; }
-    .step-highlights li { font-size: 0.78rem; color: #7A6E5F; display: flex; align-items: flex-start; gap: 0.5rem; font-weight: 500; }
-    .step-highlights li::before { content: '✓'; color: var(--gold); font-size: 0.7rem; flex-shrink: 0; }
-
-    /* ── HOW IT WORKS ── */
-    #how-it-works { background: #EDE8DC; position: relative; overflow: hidden; border-top: 1px solid rgba(200,136,42,0.15); }
-    #how-it-works::before {
-      content: ''; position: absolute;
-      width: 800px; height: 800px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(200,136,42,0.08) 0%, transparent 65%);
-      top: -300px; right: -200px; pointer-events: none;
-    }
-    #how-it-works .section-heading { color: var(--charcoal); }
-    #how-it-works .section-body { color: var(--warm-grey); }
-
-    .steps-header { display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; margin-bottom: 2rem; opacity: 1 !important; transform: none !important; }
-    .steps-header .section-body { font-size: 1.05rem; max-width: 60ch; }
-
-    .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; position: relative; }
-
-    .step-card {
-      padding: 1.75rem;
-      border: 1px solid rgba(200,136,42,0.15); border-radius: 16px;
-      background: white; transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
-      box-shadow: 0 2px 12px rgba(30,26,20,0.06);
-    }
-    .step-card:hover { background: white; border-color: rgba(200,136,42,0.35); box-shadow: 0 8px 32px rgba(200,136,42,0.12); }
-
-    .step-num { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 3.5rem; color: rgba(200,136,42,0.4); letter-spacing: -0.05em; line-height: 1; margin-bottom: 1rem; }
-    .step-title { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 1rem; color: #1E1A14; margin-bottom: 0.5rem; letter-spacing: -0.02em; }
-    .step-desc { font-size: 0.85rem; color: #5C5144; line-height: 1.65; font-weight: 400; }
-
-    /* ── CONTACT ── */
-    #contact { background: var(--cream); display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
-
-    .contact-promise { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1rem; }
-    .promise-item { display: flex; align-items: center; gap: 0.75rem; font-size: 0.9rem; color: var(--warm-grey); font-weight: 300; }
-    .promise-dot { width: 8px; height: 8px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
-
-    .contact-form-wrap {
-      background: white; border-radius: 24px; padding: 2.75rem;
-      box-shadow: 0 4px 40px rgba(30,26,20,0.07);
-      border: 1px solid rgba(200,136,42,0.1);
-    }
-    .form-title { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 1.2rem; color: var(--charcoal); margin-bottom: 1.75rem; letter-spacing: -0.02em; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    .form-group { margin-bottom: 1.1rem; }
-    .form-group label { display: block; font-size: 0.72rem; font-weight: 600; color: var(--warm-grey); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.4rem; }
-    .form-group input, .form-group textarea, .form-group select {
-      width: 100%; padding: 0.75rem 1rem;
-      border: 1.5px solid var(--warm-grey-pale); border-radius: 10px;
-      font-family: 'Work Sans', sans-serif; font-size: 0.9rem; color: var(--charcoal);
-      background: var(--cream); outline: none;
-      transition: border-color 0.2s, box-shadow 0.2s; appearance: none;
-    }
-    .form-group input::placeholder, .form-group textarea::placeholder { color: var(--warm-grey-light); }
-    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(200,136,42,0.08); }
-    .form-group textarea { resize: vertical; min-height: 100px; }
-    .form-submit {
-      width: 100%; margin-top: 0.5rem; padding: 1rem;
-      background: var(--charcoal); color: white; border: none; border-radius: 100px;
-      font-family: 'Work Sans', sans-serif; font-weight: 600; font-size: 0.9rem;
-      letter-spacing: 0.02em; cursor: none; transition: background 0.2s, transform 0.2s;
-    }
-    .form-submit:hover { background: var(--gold); transform: translateY(-2px); }
-    .form-note { text-align: center; font-size: 0.75rem; color: var(--warm-grey-light); margin-top: 1rem; }
-
-    /* ── FOOTER ── */
-    footer {
-      background: var(--charcoal-soft); padding: 3rem 4rem;
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;
-    }
-    .footer-logo { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 1.1rem; letter-spacing: -0.03em; color: var(--cream); text-decoration: none; }
-    .footer-logo em { font-style: normal; color: var(--gold); }
-    .footer-family { font-size: 0.78rem; color: var(--warm-grey); margin-top: 0.3rem; }
-    .footer-copy { font-size: 0.78rem; color: var(--warm-grey); text-align: right; }
-
-    /* ── ANIMATIONS ── */
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-
-    .reveal { opacity: 1; transform: translateY(0); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .js-loaded .reveal { opacity: 0; transform: translateY(28px); }
-    .js-loaded .reveal.visible { opacity: 1; transform: translateY(0); }
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 1024px) {
-      #hero { grid-template-columns: 1fr; padding-top: 2rem; }
-      .hero-right { display: none; }
-      .services-grid { grid-template-columns: repeat(2, 1fr); }
-      .steps-grid { grid-template-columns: repeat(2, 1fr); }
-      
-      #contact { grid-template-columns: 1fr; gap: 3rem; }
-    }
-    @media (max-width: 680px) {
-      nav { padding: 1rem 1.5rem; }
-      .nav-links { display: none; }
-      #hero, .section, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
-      .services-grid, .steps-grid { grid-template-columns: 1fr; }
-      .form-row { grid-template-columns: 1fr; }
-    }
-  </style>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AI Automations — Travio Creative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,600;12..96,700;12..96,800&family=Crimson+Pro:ital,wght@0,300;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#C8882A;--gold2:#E0A84A;--gold-pale:#F5E8C8;--gold-dim:rgba(200,136,42,0.12);
+  --cream:#FAF6EE;--off:#F4EEE2;--charcoal:#1E1A14;--warm:#3A3228;
+  --fog:#7A6E62;--mist:#B8AFA4;--pale:#E8E0D4;
+  --green:#1DB87A;--green-dim:rgba(29,184,122,0.1);
+  --blue:#2D7DD2;--blue-dim:rgba(45,125,210,0.1);
+  --red:#E84444;--red-dim:rgba(232,68,68,0.1);
+  --ff:'Bricolage Grotesque',sans-serif;
+  --ff2:'Crimson Pro',serif;
+  --ff3:'DM Mono',monospace;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff);background:var(--cream);color:var(--charcoal);overflow-x:hidden}
+
+/* ── NAV ── */
+nav{padding:1.1rem 4rem;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--pale)}
+.nav-logo{font-weight:800;font-size:1rem;letter-spacing:-.02em}
+.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:2rem}
+.nav-links a{text-decoration:none;font-size:.88rem;font-weight:600;color:var(--charcoal);transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:var(--charcoal);color:white;padding:.55rem 1.3rem;border-radius:100px;font-size:.82rem;font-weight:600;text-decoration:none;transition:background .2s}
+.nav-cta:hover{background:var(--gold)}
+
+/* ── HERO ── */
+#hero{padding:5rem 4rem 4rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;overflow:hidden;min-height:90vh}
+.hero-bg{position:absolute;inset:0;pointer-events:none}
+.hero-bg-orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.07}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:var(--gold-dim);border:1px solid rgba(200,136,42,.25);color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.35rem .9rem;border-radius:100px;margin-bottom:1.5rem}
+.hero-eyebrow-dot{width:6px;height:6px;background:var(--gold);border-radius:50%;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+h1{font-size:3.8rem;font-weight:800;letter-spacing:-.04em;line-height:1.05;margin-bottom:1.5rem}
+h1 em{font-family:var(--ff2);font-style:italic;font-weight:300;color:var(--gold)}
+.hero-body{font-size:1.05rem;color:var(--fog);line-height:1.75;max-width:46ch;margin-bottom:2rem}
+.hero-actions{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-bottom:2.5rem}
+.btn-primary{background:var(--gold);color:white;padding:.8rem 2rem;border-radius:100px;font-size:.88rem;font-weight:700;text-decoration:none;transition:background .2s,transform .2s;display:inline-flex;align-items:center;gap:.5rem}
+.btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-secondary{color:var(--charcoal);padding:.8rem 1.5rem;border-radius:100px;font-size:.88rem;font-weight:600;text-decoration:none;border:2px solid var(--pale);transition:border-color .2s}
+.btn-secondary:hover{border-color:var(--gold)}
+.hero-stats{display:flex;gap:2.5rem;padding-top:2rem;border-top:1px solid var(--pale)}
+.hero-stat-num{font-size:1.8rem;font-weight:800;letter-spacing:-.04em;color:var(--charcoal)}
+.hero-stat-label{font-size:.7rem;color:var(--fog);text-transform:uppercase;letter-spacing:.1em;font-weight:600;margin-top:.1rem}
+
+/* ── HERO RIGHT: LIVE TICKER ── */
+.hero-right{position:relative}
+.automation-ticker{background:var(--charcoal);border-radius:20px;padding:1.5rem;box-shadow:0 40px 100px rgba(30,26,20,.2);overflow:hidden}
+.ticker-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.ticker-title{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mist)}
+.ticker-live{display:flex;align-items:center;gap:.4rem;font-size:.65rem;font-weight:700;color:var(--green);letter-spacing:.08em}
+.ticker-live::before{content:'';width:7px;height:7px;background:var(--green);border-radius:50%;animation:pulse 1.5s ease-in-out infinite}
+.ticker-feed{display:flex;flex-direction:column;gap:.6rem;max-height:380px;overflow:hidden}
+.ticker-item{display:flex;align-items:flex-start;gap:.8rem;padding:.75rem;background:rgba(255,255,255,.04);border-radius:10px;border:1px solid rgba(255,255,255,.06);animation:slideIn .4s ease forwards;opacity:0}
+@keyframes slideIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.ticker-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+.ti-green{background:var(--green-dim)}
+.ti-gold{background:var(--gold-dim)}
+.ti-blue{background:var(--blue-dim)}
+.ti-red{background:var(--red-dim)}
+.ticker-content{flex:1;min-width:0}
+.ticker-label{font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.2rem}
+.tc-green{color:var(--green)}.tc-gold{color:var(--gold)}.tc-blue{color:#5B9FE8}.tc-red{color:var(--red)}
+.ticker-text{font-size:.78rem;color:rgba(255,255,255,.7);line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ticker-time{font-family:var(--ff3);font-size:.6rem;color:rgba(255,255,255,.25);margin-top:.25rem}
+.ticker-counter{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.06)}
+.tc-stat{background:rgba(255,255,255,.03);border-radius:8px;padding:.7rem}
+.tc-stat-num{font-size:1.4rem;font-weight:800;letter-spacing:-.04em;color:white;line-height:1}
+.tc-stat-lbl{font-size:.6rem;color:rgba(255,255,255,.35);text-transform:uppercase;letter-spacing:.1em;margin-top:.2rem}
+
+/* ── SECTION COMMONS ── */
+.section{padding:5rem 4rem}
+.section-eyebrow{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem}
+.section-heading{font-size:2.8rem;font-weight:800;letter-spacing:-.04em;line-height:1.1;margin-bottom:1rem}
+.section-heading em{font-family:var(--ff2);font-style:italic;font-weight:300;color:var(--gold)}
+.section-body{font-size:1rem;color:var(--fog);line-height:1.75;max-width:55ch}
+
+/* ── HOW IT WORKS ── */
+#how{background:var(--off)}
+.how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem}
+.how-card{background:var(--cream);border-radius:16px;padding:1.75rem;position:relative;overflow:hidden;border:1px solid var(--pale)}
+.how-num{font-family:var(--ff2);font-size:5rem;font-weight:300;color:var(--gold-pale);line-height:1;position:absolute;top:.5rem;right:1rem;pointer-events:none}
+.how-icon{font-size:1.6rem;margin-bottom:1rem}
+.how-title{font-size:1rem;font-weight:700;margin-bottom:.5rem;letter-spacing:-.01em}
+.how-desc{font-size:.82rem;color:var(--fog);line-height:1.6}
+
+/* ── AUTOMATIONS GRID ── */
+#automations{background:var(--cream)}
+.automations-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem}
+.auto-card{background:white;border-radius:20px;padding:2rem;border:1px solid var(--pale);position:relative;overflow:hidden;transition:border-color .2s,transform .2s,box-shadow .2s}
+.auto-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 20px 60px rgba(200,136,42,.1)}
+.auto-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
+.ac-gold::before{background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.ac-green::before{background:linear-gradient(90deg,var(--green),#16A870)}
+.ac-blue::before{background:linear-gradient(90deg,var(--blue),#5B9FE8)}
+.ac-purple::before{background:linear-gradient(90deg,#8B5CF6,#A78BFA)}
+.auto-card-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1.25rem}
+.aci-gold{background:var(--gold-dim)}
+.aci-green{background:var(--green-dim)}
+.aci-blue{background:var(--blue-dim)}
+.aci-purple{background:rgba(139,92,246,.1)}
+.auto-card-title{font-size:1.1rem;font-weight:700;letter-spacing:-.02em;margin-bottom:.5rem}
+.auto-card-desc{font-size:.85rem;color:var(--fog);line-height:1.65;margin-bottom:1.25rem}
+.auto-features{display:flex;flex-direction:column;gap:.4rem}
+.auto-feature{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--warm)}
+.auto-feature::before{content:'→';color:var(--gold);font-weight:700;flex-shrink:0}
+.auto-price{margin-top:1.25rem;padding-top:1.25rem;border-top:1px solid var(--pale);font-size:.72rem;font-weight:700;color:var(--gold);letter-spacing:.1em;text-transform:uppercase}
+
+/* ── LIVE DEMO ── */
+#demo{background:var(--charcoal);padding:5rem 4rem}
+#demo .section-eyebrow{color:var(--gold2)}
+#demo .section-heading{color:white}
+#demo .section-heading em{color:var(--gold2)}
+#demo .section-body{color:var(--mist)}
+.demo-layout{display:grid;grid-template-columns:280px 1fr;gap:2rem;margin-top:3rem;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:20px;overflow:hidden;min-height:560px}
+.demo-sidebar{background:rgba(255,255,255,.03);border-right:1px solid rgba(255,255,255,.07);padding:1.5rem 0}
+.demo-sidebar-label{font-size:.6rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.25);padding:.6rem 1.5rem .3rem}
+.demo-tab{display:flex;align-items:center;gap:.75rem;padding:.7rem 1.5rem;font-size:.82rem;font-weight:500;color:rgba(255,255,255,.5);cursor:pointer;transition:all .2s;border-left:3px solid transparent}
+.demo-tab:hover{background:rgba(255,255,255,.04);color:rgba(255,255,255,.8)}
+.demo-tab.active{background:rgba(200,136,42,.08);color:white;border-left-color:var(--gold)}
+.demo-tab-icon{width:28px;height:28px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.8rem;background:rgba(255,255,255,.06);flex-shrink:0}
+.demo-tab.active .demo-tab-icon{background:var(--gold-dim)}
+.demo-content{padding:2rem;display:none}
+.demo-content.active{display:block}
+.demo-panel-title{font-size:1.1rem;font-weight:700;color:white;margin-bottom:.3rem}
+.demo-panel-sub{font-size:.8rem;color:rgba(255,255,255,.4);margin-bottom:1.5rem}
+
+/* Email preview */
+.email-preview{background:#1A1612;border-radius:12px;border:1px solid rgba(255,255,255,.08);overflow:hidden;margin-bottom:1rem}
+.email-header{padding:.8rem 1.2rem;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between}
+.email-from{font-size:.72rem;color:rgba(255,255,255,.5)}
+.email-from strong{color:rgba(255,255,255,.8)}
+.email-subject{font-size:.72rem;color:var(--gold);font-weight:600}
+.email-body{padding:1.2rem;font-size:.8rem;color:rgba(255,255,255,.65);line-height:1.7;font-family:var(--ff3)}
+.email-body strong{color:rgba(255,255,255,.9)}
+.email-highlight{background:rgba(200,136,42,.15);border-left:2px solid var(--gold);padding:.5rem .75rem;border-radius:0 6px 6px 0;margin:.5rem 0;font-size:.78rem;color:var(--gold2)}
+.demo-trigger-row{display:flex;gap:.75rem;align-items:center;margin-top:1rem;flex-wrap:wrap}
+.demo-trigger-btn{background:var(--gold);color:white;border:none;padding:.65rem 1.4rem;border-radius:100px;font-size:.8rem;font-weight:700;cursor:pointer;transition:background .2s,transform .2s;font-family:var(--ff)}
+.demo-trigger-btn:hover{background:var(--gold2);transform:translateY(-1px)}
+.demo-trigger-note{font-size:.72rem;color:rgba(255,255,255,.3);font-style:italic}
+
+/* CRM table */
+.crm-table{width:100%;border-collapse:collapse;font-size:.78rem}
+.crm-table th{text-align:left;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);padding:.5rem .75rem;border-bottom:1px solid rgba(255,255,255,.06)}
+.crm-table td{padding:.65rem .75rem;border-bottom:1px solid rgba(255,255,255,.04);color:rgba(255,255,255,.7);vertical-align:middle}
+.crm-table tr:hover td{background:rgba(255,255,255,.03)}
+.crm-score{display:inline-block;font-size:.65rem;font-weight:700;padding:.2rem .55rem;border-radius:100px}
+.score-hot{background:rgba(232,68,68,.15);color:#FF8080}
+.score-warm{background:rgba(200,136,42,.15);color:var(--gold2)}
+.score-cold{background:rgba(255,255,255,.06);color:rgba(255,255,255,.4)}
+.crm-status{display:inline-flex;align-items:center;gap:.35rem;font-size:.68rem;font-weight:600}
+.cs-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+
+/* Report card */
+.report-card{background:#1A1612;border-radius:12px;border:1px solid rgba(255,255,255,.08);padding:1.2rem;margin-bottom:.75rem}
+.report-card-title{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.75rem}
+.report-metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-bottom:.75rem}
+.report-metric{text-align:center}
+.report-metric-num{font-size:1.5rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.report-metric-lbl{font-size:.6rem;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.08em;margin-top:.2rem}
+.rm-gold{color:var(--gold)}
+.rm-green{color:var(--green)}
+.rm-blue{color:#5B9FE8}
+.sparkbar-row{display:flex;align-items:flex-end;gap:3px;height:40px}
+.sparkbar{flex:1;background:var(--gold-dim);border-radius:2px 2px 0 0;transition:height .3s}
+.sparkbar.active{background:var(--gold)}
+
+/* ── PRICING ── */
+#pricing{background:var(--off);padding:5rem 4rem}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.pricing-card{background:var(--cream);border-radius:20px;padding:2rem;border:1px solid var(--pale);position:relative}
+.pricing-card.featured{background:var(--charcoal);border-color:var(--gold);box-shadow:0 30px 80px rgba(200,136,42,.15)}
+.pricing-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--gold);color:white;font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .9rem;border-radius:100px;white-space:nowrap}
+.pricing-name{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--fog);margin-bottom:.5rem}
+.pricing-card.featured .pricing-name{color:var(--mist)}
+.pricing-price{font-size:2.5rem;font-weight:800;letter-spacing:-.05em;line-height:1;margin-bottom:.3rem}
+.pricing-card.featured .pricing-price{color:white}
+.pricing-price span{font-size:.9rem;font-weight:400;color:var(--fog)}
+.pricing-desc{font-size:.82rem;color:var(--fog);margin-bottom:1.5rem;line-height:1.55}
+.pricing-card.featured .pricing-desc{color:var(--mist)}
+.pricing-features{display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.75rem}
+.pf{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--warm)}
+.pricing-card.featured .pf{color:rgba(255,255,255,.75)}
+.pf-check{width:18px;height:18px;background:var(--green-dim);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.55rem;flex-shrink:0;color:var(--green)}
+.pricing-cta{display:block;text-align:center;padding:.8rem;border-radius:100px;font-size:.85rem;font-weight:700;text-decoration:none;transition:all .2s}
+.pricing-cta-outline{border:2px solid var(--pale);color:var(--charcoal)}
+.pricing-cta-outline:hover{border-color:var(--gold);color:var(--gold)}
+.pricing-cta-solid{background:var(--gold);color:white}
+.pricing-cta-solid:hover{background:var(--gold2)}
+
+/* ── CTA STRIP ── */
+#cta{background:var(--gold);padding:4rem;text-align:center}
+#cta h2{font-size:2.5rem;font-weight:800;letter-spacing:-.04em;color:white;margin-bottom:.75rem}
+#cta h2 em{font-family:var(--ff2);font-style:italic;font-weight:300}
+#cta p{color:rgba(255,255,255,.8);font-size:1rem;margin-bottom:2rem}
+.cta-btn-white{background:white;color:var(--gold);padding:.85rem 2.5rem;border-radius:100px;font-size:.9rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;transition:transform .2s,box-shadow .2s}
+.cta-btn-white:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(0,0,0,.15)}
+
+/* ── FOOTER ── */
+footer{background:var(--charcoal);padding:2rem 4rem;display:flex;align-items:center;justify-content:space-between}
+.footer-logo{font-weight:800;font-size:.9rem;color:white}
+.footer-logo span{color:var(--gold)}
+.footer-copy{font-size:.75rem;color:var(--fog)}
+.footer-link{color:var(--gold);text-decoration:none;font-size:.75rem;font-weight:600}
+
+/* ── ANIMATIONS ── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
 </head>
 <body>
 
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">travio<span>.</span>creative</div>
+  <div class="nav-links">
+    <a href="#how">How it works</a>
+    <a href="#automations">Automations</a>
+    <a href="#demo">Live demo</a>
+    <a href="#pricing">Pricing</a>
+    <a href="https://traviocreative.com" class="nav-cta">Get started →</a>
+  </div>
+</nav>
 
-  <nav id="navbar">
-    <a href="#hero" class="nav-logo">travio<em>.</em>creative</a>
-    <ul class="nav-links">
-      <li><a href="#services">Services</a></li>
-      <li><a href="#portfolio">Work</a></li>
-      <li><a href="#how-it-works">Process</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="#contact" class="cta-link">Start a project →</a></li>
-    </ul>
-  </nav>
-
-  <section id="hero">
-    <div style="position:absolute; top:0; left:0; right:0; bottom:0; pointer-events:none; overflow:hidden; z-index:0;">
-      <svg style="position:absolute; top:50%; left:50%; transform:translate(-28%,-50%); opacity:0.13;" width="380" height="440" viewBox="0 0 380 440" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <pattern id="dotgrid" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
-            <circle cx="2" cy="2" r="1.8" fill="#C8882A"/>
-          </pattern>
-        </defs>
-        <rect width="380" height="440" fill="url(#dotgrid)"/>
-      </svg>
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-bg-orb" style="width:600px;height:600px;background:var(--gold);top:-200px;right:-100px"></div>
+    <div class="hero-bg-orb" style="width:400px;height:400px;background:#2D7DD2;bottom:-100px;left:-50px"></div>
+  </div>
+  <div class="hero-left">
+    <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>Pay once. Runs forever. No subscription.</div>
+    <h1>Your back-office,<br><em>on autopilot.</em></h1>
+    <p class="hero-body">No Zapier to figure out. No GoHighLevel learning curve. No monthly bills. We custom-build AI automations for your exact business — and hand them to you fully running in 48 hours.</p>
+    <div class="hero-actions">
+      <a href="#demo" class="btn-primary">See it live →</a>
+      <a href="https://traviocreative.com#contact" class="btn-secondary">Talk to us</a>
     </div>
-    <div class="hero-left">
-      <div class="hero-tag">
-        <span class="hero-tag-dot"></span>
-        Now taking new projects
-      </div>
-      <h1 class="hero-headline">
-        We build<br>
-        the <span class="line-gold line-serif">path.</span><br>
-        You run the<br>
-        business.
-      </h1>
-      <p class="hero-body">Travio Creative helps small businesses look great online, automate the boring stuff, and grow — without the agency price tag.</p>
-      <div class="hero-actions">
-        <a href="#contact" class="btn-gold">Start a project →</a>
-        <a href="#services" class="btn-outline">See what we do</a>
-      </div>
-      <div class="hero-stats">
-        <div><div class="stat-label">Projects start at</div><div class="stat-num">$500</div></div>
-        <div><div class="stat-label">Typical delivery</div><div class="stat-num">1–2 wks</div></div>
-        <div><div class="stat-label">Response time</div><div class="stat-num">24 hrs</div></div>
-      </div>
-    </div>
-    <div class="hero-right">
-      <div class="hero-collage">
-        <div class="collage-glow"></div>
-
-        <!-- Card 1: Ember & Grain — back left, menu UI -->
-        <div class="collage-card cc-ember">
-          <div class="ember-menu">
-            <div class="ember-menu-row">
-              <span class="ember-menu-dot"></span>
-              <span class="ember-menu-item">Smoked Brisket Plate</span>
-              <span class="ember-menu-price">$24</span>
-            </div>
-            <div class="ember-menu-row">
-              <span class="ember-menu-dot"></span>
-              <span class="ember-menu-item">Grain Bowl + Egg</span>
-              <span class="ember-menu-price">$16</span>
-            </div>
-            <div class="ember-menu-row">
-              <span class="ember-menu-dot"></span>
-              <span class="ember-menu-item">Ember Latte</span>
-              <span class="ember-menu-price">$7</span>
-            </div>
-          </div>
-          <div class="collage-card-label">Restaurant</div>
-          <div class="collage-card-name">Ember & Grain<br>Café</div>
-          <span class="collage-card-tag tag-amber">Website</span>
-        </div>
-
-        <!-- Card 2: Maison Féroce — back right, booking form -->
-        <div class="collage-card cc-feroce">
-          <div class="feroce-form">
-            <div class="feroce-label">Service</div>
-            <div class="feroce-input">Brazilian Blowout · 90 min</div>
-            <div class="feroce-label">Available times</div>
-            <div class="feroce-slots">
-              <div class="feroce-slot">10:00</div>
-              <div class="feroce-slot active">11:30</div>
-              <div class="feroce-slot">2:00</div>
-            </div>
-            <div class="feroce-btn">Book Appointment →</div>
-          </div>
-          <div class="collage-card-label">Beauty</div>
-          <div class="collage-card-name">Maison<br>Féroce</div>
-          <span class="collage-card-tag tag-pink">Booking site</span>
-        </div>
-
-        <!-- Card 3: Crestline — center front, dashboard UI -->
-        <div class="collage-card cc-crestline">
-          <div class="crestline-ui">
-            <div class="crestline-topbar">
-              <div class="crestline-avatar-row">
-                <div class="crestline-avatar" style="background:#2A4A6A;"></div>
-                <div class="crestline-avatar" style="background:#1A3A5A;"></div>
-              </div>
-              <div class="crestline-status">● On Track</div>
-            </div>
-            <div class="crestline-stat-row">
-              <div class="crestline-stat">
-                <div class="crestline-stat-num">78%</div>
-                <div class="crestline-stat-lbl">Complete</div>
-              </div>
-              <div class="crestline-stat">
-                <div class="crestline-stat-num">14d</div>
-                <div class="crestline-stat-lbl">Remaining</div>
-              </div>
-            </div>
-            <div class="crestline-bars">
-              <div class="crestline-bar-row">
-                <div class="crestline-bar-label">Foundation</div>
-                <div class="crestline-bar-track"><div class="crestline-bar-fill" style="width:100%"></div></div>
-              </div>
-              <div class="crestline-bar-row">
-                <div class="crestline-bar-label">Framing</div>
-                <div class="crestline-bar-track"><div class="crestline-bar-fill" style="width:85%"></div></div>
-              </div>
-              <div class="crestline-bar-row">
-                <div class="crestline-bar-label">Electrical</div>
-                <div class="crestline-bar-track"><div class="crestline-bar-fill" style="width:42%"></div></div>
-              </div>
-            </div>
-          </div>
-          <div class="collage-card-label">Contractor</div>
-          <div class="collage-card-name">Crestline<br>Client Portal</div>
-          <span class="collage-card-tag tag-blue">Dashboard</span>
-        </div>
-
-        <!-- Card 4: AI Automation — glassmorphism floating -->
-        <div class="collage-card cc-ai">
-          <div class="ai-card-inner">
-            <div class="collage-card-label">Automation</div>
-            <div class="collage-card-name" style="font-size:0.85rem">AI Follow-up<br>Engine</div>
-            <div class="ai-bar-row">
-              <div class="ai-bar"><div class="ai-bar-fill" style="width:92%"></div></div>
-              <div class="ai-bar"><div class="ai-bar-fill" style="width:67%"></div></div>
-            </div>
-            <div class="ai-typing">
-              <div class="ai-dot"></div>
-              <div class="ai-dot"></div>
-              <div class="ai-dot"></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <div class="marquee-wrap">
-    <div class="marquee-track">
-      <div class="marquee-item"><strong>Websites</strong><span class="marquee-sep"></span></div>
-      <div class="marquee-item">Dashboards<span class="marquee-sep"></span></div>
-      <div class="marquee-item"><strong>AI Automations</strong><span class="marquee-sep"></span></div>
-      <div class="marquee-item">Client Portals<span class="marquee-sep"></span></div>
-      <div class="marquee-item"><strong>Landing Pages</strong><span class="marquee-sep"></span></div>
-      <div class="marquee-item">Onboarding Flows<span class="marquee-sep"></span></div>
-      <div class="marquee-item"><strong>Websites</strong><span class="marquee-sep"></span></div>
-      <div class="marquee-item">Dashboards<span class="marquee-sep"></span></div>
-      <div class="marquee-item"><strong>AI Automations</strong><span class="marquee-sep"></span></div>
-      <div class="marquee-item">Client Portals<span class="marquee-sep"></span></div>
-      <div class="marquee-item"><strong>Landing Pages</strong><span class="marquee-sep"></span></div>
-      <div class="marquee-item">Onboarding Flows<span class="marquee-sep"></span></div>
+    <div class="hero-stats">
+      <div><div class="hero-stat-num">$0/mo</div><div class="hero-stat-label">No recurring fees</div></div>
+      <div><div class="hero-stat-num">$300</div><div class="hero-stat-label">starting price</div></div>
+      <div><div class="hero-stat-num">48hr</div><div class="hero-stat-label">setup time</div></div>
     </div>
   </div>
-
-  <section id="portfolio" class="section">
-    <div class="portfolio-header">
-      <div>
-        <span class="section-eyebrow">Our work</span>
-        <h2 class="section-heading">Built by Travio,<br>loved by clients</h2>
+  <div class="hero-right">
+    <div class="automation-ticker">
+      <div class="ticker-header">
+        <div class="ticker-title">Automation Activity</div>
+        <div class="ticker-live">LIVE</div>
       </div>
-      <p class="section-body">Every project is custom-built for the business behind it. Here's a look at what we've been making.</p>
+      <div class="ticker-feed" id="ticker-feed"></div>
+      <div class="ticker-counter">
+        <div class="tc-stat"><div class="tc-stat-num" id="tc-sent">0</div><div class="tc-stat-lbl">Emails sent today</div></div>
+        <div class="tc-stat"><div class="tc-stat-num" id="tc-leads">0</div><div class="tc-stat-lbl">Leads captured</div></div>
+        <div class="tc-stat"><div class="tc-stat-num" id="tc-hours">0.0</div><div class="tc-stat-lbl">Hours saved</div></div>
+        <div class="tc-stat"><div class="tc-stat-num" id="tc-rate">0%</div><div class="tc-stat-lbl">Open rate</div></div>
+      </div>
     </div>
-    <div class="portfolio-grid">
+  </div>
+</section>
 
-      <!-- Ember & Grain — live spec project -->
-      <a href="https://ember-cafe-spec.vercel.app/" target="_blank" rel="noopener" class="portfolio-card reveal">
-        <div class="portfolio-card-thumb">
-          <div class="portfolio-card-thumb-inner thumb-ember">
-            <div class="thumb-ember-text">Ember & Grain</div>
-          </div>
+<!-- HOW IT WORKS -->
+<section id="how" class="section">
+  <div class="section-eyebrow">How it works</div>
+  <h2 class="section-heading">Done for you.<br><em>In 48 hours.</em></h2>
+  <p class="section-body">Other tools give you a platform and a blank canvas. We give you a finished, running automation — built around how your business actually works, using the tools you already have.</p>
+  <div class="how-grid">
+    <div class="how-card reveal">
+      <div class="how-num">01</div>
+      <div class="how-icon">☕</div>
+      <div class="how-title">Quick 30-minute call</div>
+      <div class="how-desc">We learn your workflow — what you're doing manually, what tools you already use, and where the biggest time drains are. No jargon, no sales pitch.</div>
+    </div>
+    <div class="how-card reveal" style="transition-delay:.1s">
+      <div class="how-num">02</div>
+      <div class="how-icon">🔧</div>
+      <div class="how-title">We build it around you</div>
+      <div class="how-desc">No templates. No cookie-cutter workflows. Every automation is built specifically for your business — plugged into the tools you already use like Gmail, Calendly, or Google Sheets.</div>
+    </div>
+    <div class="how-card reveal" style="transition-delay:.2s">
+      <div class="how-num">03</div>
+      <div class="how-icon">👀</div>
+      <div class="how-title">You see it before it goes live</div>
+      <div class="how-desc">We walk you through exactly what triggers, what gets sent, and to who. You approve it. No surprises, no hidden logic, no "trust us."</div>
+    </div>
+    <div class="how-card reveal" style="transition-delay:.3s">
+      <div class="how-num">04</div>
+      <div class="how-icon">🚀</div>
+      <div class="how-title">Live in 48 hours. Free forever after.</div>
+      <div class="how-desc">We flip the switch. It runs. You never touch it again — and you never pay another monthly bill for it. That's the whole point.</div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTOMATIONS -->
+<section id="automations" class="section">
+  <div class="section-eyebrow">What we automate</div>
+  <h2 class="section-heading">Four automations.<br><em>Built for your business.</em></h2>
+  <p class="section-body">Other platforms give you a template and leave you to figure it out. We build these custom — plugged into your tools, written in your voice, working the way your business works.</p>
+  <div class="automations-grid" style="margin-top:3rem">
+    <div class="auto-card ac-gold reveal">
+      <div class="auto-card-icon aci-gold">📧</div>
+      <div class="auto-card-title">Booking Confirmations & Reminders</div>
+      <div class="auto-card-desc">The moment a customer books, they get a branded confirmation — then a reminder 48 hours out and again 2 hours before. No-shows drop. You touch nothing. Works with Calendly, Acuity, Google Calendar, or your booking system.</div>
+      <div class="auto-features">
+        <div class="auto-feature">Instant confirmation on every booking</div>
+        <div class="auto-feature">Smart 48hr + 2hr reminders</div>
+        <div class="auto-feature">Reschedule link included</div>
+        <div class="auto-feature">Plugs into tools you already use</div>
+      </div>
+      <div class="auto-price">From $300 one-time · No monthly fee</div>
+    </div>
+    <div class="auto-card ac-green reveal" style="transition-delay:.1s">
+      <div class="auto-card-icon aci-green">🤖</div>
+      <div class="auto-card-title">AI Follow-Up Emails</div>
+      <div class="auto-card-desc">When someone fills out your contact form, an AI reads their message and writes a warm, personal reply within minutes — in your voice, not a robot's. Inquiries that used to go cold now get a response before your competitor even opens their inbox.</div>
+      <div class="auto-features">
+        <div class="auto-feature">Replies in under 3 minutes, 24/7</div>
+        <div class="auto-feature">AI personalizes every response</div>
+        <div class="auto-feature">Sounds like you wrote it</div>
+        <div class="auto-feature">Escalates to you when needed</div>
+      </div>
+      <div class="auto-price">From $400 one-time · Converts more inquiries</div>
+    </div>
+    <div class="auto-card ac-blue reveal" style="transition-delay:.2s">
+      <div class="auto-card-icon aci-blue">📊</div>
+      <div class="auto-card-title">Auto-Generated Weekly Reports</div>
+      <div class="auto-card-desc">Every Monday at 7am, a clean summary of last week arrives in your inbox — bookings, revenue, no-shows, top services, trends. No log-ins, no dashboards, no pulling numbers yourself. Just the information you actually need, ready when your week starts.</div>
+      <div class="auto-features">
+        <div class="auto-feature">Auto-delivered, no log-in required</div>
+        <div class="auto-feature">Revenue, bookings, no-show rate</div>
+        <div class="auto-feature">AI highlights key trends</div>
+        <div class="auto-feature">Shareable with your team</div>
+      </div>
+      <div class="auto-price">From $350 one-time · Know your numbers always</div>
+    </div>
+    <div class="auto-card ac-purple reveal" style="transition-delay:.3s">
+      <div class="auto-card-icon aci-purple">🎯</div>
+      <div class="auto-card-title">Lead Capture & CRM Integration</div>
+      <div class="auto-card-desc">Every inquiry gets scored, tagged, and dropped into your CRM the moment they fill out a form. Hot leads get followed up immediately. Cold ones go into a nurture sequence. Works with your existing CRM — HubSpot free, Notion, Google Sheets, whatever you already have.</div>
+      <div class="auto-features">
+        <div class="auto-feature">Auto-scored by interest level</div>
+        <div class="auto-feature">Syncs into your existing CRM</div>
+        <div class="auto-feature">Follow-up sequences triggered</div>
+        <div class="auto-feature">Never lose a lead again</div>
+      </div>
+      <div class="auto-price">From $450 one-time · Convert more inquiries</div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS WITH YOUR TOOLS -->
+<section class="section" style="background:var(--charcoal);padding:4rem">
+  <div class="section-eyebrow" style="color:var(--gold2)">No switching, no new software</div>
+  <h2 class="section-heading" style="color:white">We plug into what<br><em>you already have.</em></h2>
+  <p class="section-body" style="color:var(--mist);margin-bottom:3rem">The other guys want to replace your whole stack and charge you monthly forever. We don't. We connect your automations to whatever you're already using.</p>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem">
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:1.25rem;text-align:center">
+      <div style="font-size:1.5rem;margin-bottom:.5rem">📅</div>
+      <div style="font-size:.82rem;font-weight:700;color:white;margin-bottom:.2rem">Calendly</div>
+      <div style="font-size:.72rem;color:var(--fog)">Booking triggers</div>
+    </div>
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:1.25rem;text-align:center">
+      <div style="font-size:1.5rem;margin-bottom:.5rem">📬</div>
+      <div style="font-size:.82rem;font-weight:700;color:white;margin-bottom:.2rem">Gmail</div>
+      <div style="font-size:.72rem;color:var(--fog)">Email delivery</div>
+    </div>
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:1.25rem;text-align:center">
+      <div style="font-size:1.5rem;margin-bottom:.5rem">📊</div>
+      <div style="font-size:.82rem;font-weight:700;color:white;margin-bottom:.2rem">Google Sheets</div>
+      <div style="font-size:.72rem;color:var(--fog)">Reports + data</div>
+    </div>
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:1.25rem;text-align:center">
+      <div style="font-size:1.5rem;margin-bottom:.5rem">🟠</div>
+      <div style="font-size:.82rem;font-weight:700;color:white;margin-bottom:.2rem">HubSpot Free</div>
+      <div style="font-size:.72rem;color:var(--fog)">CRM sync</div>
+    </div>
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:1.25rem;text-align:center">
+      <div style="font-size:1.5rem;margin-bottom:.5rem">🗓️</div>
+      <div style="font-size:.82rem;font-weight:700;color:white;margin-bottom:.2rem">Google Calendar</div>
+      <div style="font-size:.72rem;color:var(--fog)">Scheduling sync</div>
+    </div>
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:1.25rem;text-align:center">
+      <div style="font-size:1.5rem;margin-bottom:.5rem">◼</div>
+      <div style="font-size:.82rem;font-weight:700;color:white;margin-bottom:.2rem">Notion</div>
+      <div style="font-size:.72rem;color:var(--fog)">CRM + tracking</div>
+    </div>
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:1.25rem;text-align:center">
+      <div style="font-size:1.5rem;margin-bottom:.5rem">💳</div>
+      <div style="font-size:.82rem;font-weight:700;color:white;margin-bottom:.2rem">Stripe</div>
+      <div style="font-size:.72rem;color:var(--fog)">Payment triggers</div>
+    </div>
+    <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:1.25rem;text-align:center">
+      <div style="font-size:1.5rem;margin-bottom:.5rem">🔗</div>
+      <div style="font-size:.82rem;font-weight:700;color:white;margin-bottom:.2rem">Your website</div>
+      <div style="font-size:.72rem;color:var(--fog)">Any contact form</div>
+    </div>
+  </div>
+  <p style="font-size:.8rem;color:var(--fog);margin-top:1.5rem;text-align:center">Using something else? Ask us — we likely connect to it.</p>
+</section>
+
+<!-- BEFORE / AFTER STORIES -->
+<section class="section" style="background:var(--off)">
+  <div class="section-eyebrow">Real results</div>
+  <h2 class="section-heading">Before &amp; after.<br><em>Real numbers.</em></h2>
+  <p class="section-body">What actually changes when the automations go live.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem">
+
+    <div style="background:var(--cream);border-radius:20px;padding:2rem;border:1px solid var(--pale)">
+      <div style="font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--fog);margin-bottom:1rem">Maria · Salon owner, 3-chair shop</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem">
+        <div style="background:rgba(232,68,68,.06);border-radius:12px;padding:1rem;border:1px solid rgba(232,68,68,.12)">
+          <div style="font-size:.65rem;font-weight:700;color:var(--red);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem">Before</div>
+          <div style="font-size:.82rem;color:var(--warm);line-height:1.6">Spending <strong>4 hrs/week</strong> on reminder calls. 3–4 no-shows per week. Manually texting clients the day before appointments.</div>
         </div>
-        <div class="portfolio-card-body">
-          <span class="portfolio-card-tag">Website</span>
-          <div class="portfolio-card-name">Ember & Grain Café</div>
-          <div class="portfolio-card-desc">Full marketing site for a cozy neighborhood café — hero, menu, gallery, testimonials, and reservation form. Built to convert foot traffic into loyal regulars.</div>
-          <div class="portfolio-card-footer">
-            <span class="portfolio-card-meta">Restaurant · Single-page site</span>
-            <span class="portfolio-card-arrow">View live →</span>
-          </div>
+        <div style="background:rgba(29,184,122,.06);border-radius:12px;padding:1rem;border:1px solid rgba(29,184,122,.15)">
+          <div style="font-size:.65rem;font-weight:700;color:var(--green);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem">After</div>
+          <div style="font-size:.82rem;color:var(--warm);line-height:1.6">Reminders fire automatically. <strong>No-shows dropped to 1/week.</strong> Maria reclaimed 4 hours. Clients comment the salon "feels more professional."</div>
         </div>
-      </a>
-
-      <!-- Maison Féroce — live spec project -->
-      <a href="https://maison-feroce-spec.vercel.app/" target="_blank" rel="noopener" class="portfolio-card reveal reveal-delay-1">
-        <div class="portfolio-card-thumb">
-          <div class="portfolio-card-thumb-inner thumb-feroce">
-            <div class="thumb-feroce-text">Maison Féroce</div>
-          </div>
-        </div>
-        <div class="portfolio-card-body">
-          <span class="portfolio-card-tag">Website</span>
-          <div class="portfolio-card-name">Maison Féroce Salon</div>
-          <div class="portfolio-card-desc">Bold, editorial site for a boutique hair atelier — services menu, team profiles, Instagram feed, gallery, and booking form. Built to attract high-end clientele.</div>
-          <div class="portfolio-card-footer">
-            <span class="portfolio-card-meta">Beauty · Booking site</span>
-            <span class="portfolio-card-arrow">View live →</span>
-          </div>
-        </div>
-      </a>
-
-      <!-- Crestline Construction — live spec project -->
-      <a href="https://crestline-portal-spec.vercel.app/" target="_blank" rel="noopener" class="portfolio-card reveal reveal-delay-2">
-        <div class="portfolio-card-thumb">
-          <div class="portfolio-card-thumb-inner thumb-crestline">
-            <div class="thumb-crestline-inner">
-              <span class="thumb-crestline-label">Crestline</span>
-              <span class="thumb-crestline-tag">Client Portal</span>
-            </div>
-          </div>
-        </div>
-        <div class="portfolio-card-body">
-          <span class="portfolio-card-tag">Dashboard</span>
-          <div class="portfolio-card-name">Crestline Construction Portal</div>
-          <div class="portfolio-card-desc">A premium client portal for a general contractor — project timeline, before/after photo slider, AI assistant, and live progress stats. Clients always know what's happening.</div>
-          <div class="portfolio-card-footer">
-            <span class="portfolio-card-meta">Trades · Client dashboard</span>
-            <span class="portfolio-card-arrow">View live →</span>
-          </div>
-        </div>
-      </a>
-
+      </div>
+      <div style="font-size:.78rem;color:var(--fog);font-style:italic;padding-top:1rem;border-top:1px solid var(--pale)">"I didn't have to learn any new software. It just works."</div>
     </div>
 
-    <!-- Featured project showcase -->
-    <div class="featured-project reveal">
-      <div class="featured-project-content">
-        <div class="featured-label"><span class="featured-label-dot"></span>Featured project</div>
-        <div class="featured-title">A client portal that feels like a product</div>
-        <div class="featured-desc">Built for a general contractor, this portal gives clients real-time project visibility — no more “where are we at?” texts. Project timelines, photo comparisons, an AI assistant, and live stats, all in one place.</div>
-        <div class="featured-chips">
-          <span class="featured-chip">Gantt Timeline</span>
-          <span class="featured-chip">Before / After Slider</span>
-          <span class="featured-chip">AI Assistant</span>
-          <span class="featured-chip">Animated Stats</span>
-          <span class="featured-chip">Glassmorphism UI</span>
+    <div style="background:var(--cream);border-radius:20px;padding:2rem;border:1px solid var(--pale)">
+      <div style="font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--fog);margin-bottom:1rem">Dani · Independent contractor, home services</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem">
+        <div style="background:rgba(232,68,68,.06);border-radius:12px;padding:1rem;border:1px solid rgba(232,68,68,.12)">
+          <div style="font-size:.65rem;font-weight:700;color:var(--red);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem">Before</div>
+          <div style="font-size:.82rem;color:var(--warm);line-height:1.6">Inquiries from the website sat for <strong>6–24 hours</strong> before a reply. Lost jobs to faster competitors. No system tracking who asked what.</div>
         </div>
-        <a href="https://crestline-portal-spec.vercel.app/" target="_blank" rel="noopener" class="featured-cta">View live demo →</a>
+        <div style="background:rgba(29,184,122,.06);border-radius:12px;padding:1rem;border:1px solid rgba(29,184,122,.15)">
+          <div style="font-size:.65rem;font-weight:700;color:var(--green);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem">After</div>
+          <div style="font-size:.82rem;color:var(--warm);line-height:1.6">Every inquiry gets a <strong>personalized AI reply in under 3 minutes</strong> — day or night. Leads auto-logged to a Google Sheet. Closed 2 new jobs in week one.</div>
+        </div>
       </div>
-      <div class="featured-project-visual">
-        <div class="featured-mock">
-          <div class="mock-topbar">
-            <div class="mock-dot" style="background:#E8750A"></div>
-            <div class="mock-dot" style="background:rgba(255,255,255,0.15)"></div>
-            <div class="mock-dot" style="background:rgba(255,255,255,0.15)"></div>
-            <span class="mock-title">Crestline Portal</span>
-            <span class="mock-badge">Live</span>
-          </div>
-          <div class="mock-stat-row">
-            <div class="mock-stat"><div class="mock-stat-val">78%</div><div class="mock-stat-lbl">Complete</div></div>
-            <div class="mock-stat"><div class="mock-stat-val">14</div><div class="mock-stat-lbl">Days left</div></div>
-            <div class="mock-stat"><div class="mock-stat-val">3</div><div class="mock-stat-lbl">Open items</div></div>
-          </div>
-          <div class="mock-bar-row">
-            <div><div class="mock-bar-label"><span>Foundation</span><span>100%</span></div><div class="mock-bar-track"><div class="mock-bar-fill" style="width:100%"></div></div></div>
-            <div><div class="mock-bar-label"><span>Framing</span><span>85%</span></div><div class="mock-bar-track"><div class="mock-bar-fill" style="width:85%"></div></div></div>
-            <div><div class="mock-bar-label"><span>Electrical</span><span>40%</span></div><div class="mock-bar-track"><div class="mock-bar-fill" style="width:40%"></div></div></div>
-            <div><div class="mock-bar-label"><span>Finishing</span><span>10%</span></div><div class="mock-bar-track"><div class="mock-bar-fill" style="width:10%"></div></div></div>
-          </div>
+      <div style="font-size:.78rem;color:var(--fog);font-style:italic;padding-top:1rem;border-top:1px solid var(--pale)">"It's like having an assistant working while I'm on the job site."</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIVE DEMO -->
+<section id="demo" class="section" style="background:var(--charcoal)">
+  <div class="section-eyebrow" style="color:var(--gold2)">Interactive demo</div>
+  <h2 class="section-heading" style="color:white">See it <em>actually work.</em></h2>
+  <p class="section-body" style="color:var(--mist)">Click through each automation below. This is a live preview of exactly what your customers and you would see.</p>
+
+  <div class="demo-layout">
+    <div class="demo-sidebar">
+      <div class="demo-sidebar-label">Automations</div>
+      <div class="demo-tab active" onclick="switchDemo('booking',this)">
+        <div class="demo-tab-icon">📧</div>Booking Confirmation
+      </div>
+      <div class="demo-tab" onclick="switchDemo('followup',this)">
+        <div class="demo-tab-icon">🤖</div>AI Follow-Up
+      </div>
+      <div class="demo-tab" onclick="switchDemo('report',this)">
+        <div class="demo-tab-icon">📊</div>Weekly Report
+      </div>
+      <div class="demo-tab" onclick="switchDemo('crm',this)">
+        <div class="demo-tab-icon">🎯</div>Lead CRM
+      </div>
+    </div>
+
+    <!-- BOOKING DEMO -->
+    <div class="demo-content active" id="demo-booking">
+      <div class="demo-panel-title">Booking Confirmation Email</div>
+      <div class="demo-panel-sub">Triggered instantly when a customer books an appointment</div>
+      <div class="email-preview">
+        <div class="email-header">
+          <div class="email-from">From: <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a8c0cdc4c4c7e8d1c7dddacadddbc1c6cddbdb86cbc7c5">[email&#160;protected]</a></strong> · To: <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9ffceaecebf0f2faeddffaf2fef6f3b1fcf0f2">[email&#160;protected]</a></strong></div>
+          <div class="email-subject">✅ Booking Confirmed — Tuesday Nov 12 @ 2:00pm</div>
+        </div>
+        <div class="email-body" id="booking-email-body">
+          <strong>Hi Jamie,</strong><br><br>
+          Your appointment is confirmed! Here are the details:<br><br>
+          <div class="email-highlight">📅 Tuesday, April 15 at 2:00pm<br>📍 Your Business · 123 Main St<br>⏱ 60 minutes · Deep Clean Service</div>
+          <br>Need to reschedule? <span style="color:var(--gold2)">Click here →</span><br><br>
+          See you soon,<br><strong>The Team</strong>
+        </div>
+      </div>
+      <div class="demo-trigger-row">
+        <button class="demo-trigger-btn" onclick="triggerBookingReminder()">▶ Send 48hr Reminder</button>
+        <span class="demo-trigger-note">Watch the email update automatically</span>
+      </div>
+    </div>
+
+    <!-- FOLLOW-UP DEMO -->
+    <div class="demo-content" id="demo-followup">
+      <div class="demo-panel-title">AI Follow-Up Email Generator</div>
+      <div class="demo-panel-sub">Paste an inquiry — watch AI write a personalized reply in seconds</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+        <div>
+          <div style="font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:.5rem">Customer Inquiry</div>
+          <textarea id="inquiry-input" style="width:100%;background:#1A1612;border:1px solid rgba(255,255,255,.1);border-radius:10px;color:rgba(255,255,255,.8);padding:1rem;font-family:var(--ff3);font-size:.75rem;line-height:1.6;resize:none;height:180px;outline:none" placeholder="Paste an inquiry here...">Hi, I saw your website and I'm interested in getting a quote for cleaning my 3-bedroom home. I have two dogs so it gets messy quickly. Do you offer recurring services? What are your rates?</textarea>
+          <button class="demo-trigger-btn" style="margin-top:.75rem;width:100%" onclick="generateFollowUp()">🤖 Generate AI Reply →</button>
+        </div>
+        <div>
+          <div style="font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:.5rem">AI-Generated Reply</div>
+          <div id="followup-output" style="background:#1A1612;border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:1rem;font-family:var(--ff3);font-size:.75rem;line-height:1.6;color:rgba(255,255,255,.5);height:180px;overflow-y:auto;font-style:italic">← Click generate to see the AI write a personalized reply...</div>
         </div>
       </div>
     </div>
-  </section>
 
-  <section id="services" class="section">
-    <div class="services-header">
-      <div>
-        <span class="section-eyebrow">What we offer</span>
-        <h2 class="section-heading">Everything your<br>business needs online</h2>
+    <!-- REPORT DEMO -->
+    <div class="demo-content" id="demo-report">
+      <div class="demo-panel-title">Weekly Business Report</div>
+      <div class="demo-panel-sub">Auto-generated every Monday at 7am and delivered to your inbox</div>
+      <div class="report-card">
+        <div class="report-card-title">Week of Apr 7–13, 2026</div>
+        <div class="report-metric-row">
+          <div class="report-metric"><div class="report-metric-num rm-gold" id="r-bookings">0</div><div class="report-metric-lbl">Bookings</div></div>
+          <div class="report-metric"><div class="report-metric-num rm-green" id="r-revenue">$0</div><div class="report-metric-lbl">Revenue</div></div>
+          <div class="report-metric"><div class="report-metric-num rm-blue" id="r-noshows">0%</div><div class="report-metric-lbl">No-show rate</div></div>
+        </div>
+        <div style="font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:.4rem">Daily bookings</div>
+        <div class="sparkbar-row" id="sparkbars">
+          <div class="sparkbar" style="height:60%"></div>
+          <div class="sparkbar" style="height:80%"></div>
+          <div class="sparkbar" style="height:45%"></div>
+          <div class="sparkbar" style="height:90%"></div>
+          <div class="sparkbar active" style="height:70%"></div>
+          <div class="sparkbar" style="height:55%"></div>
+          <div class="sparkbar" style="height:40%"></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;font-size:.58rem;color:rgba(255,255,255,.2);margin-top:.3rem"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
       </div>
-      <p class="section-body">From a clean website to smart automations, we build the digital tools that make your business look like it has a full team behind it.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card reveal">
-        <div class="service-icon-wrap">🌐</div>
-        <div class="service-name">Websites & Landing Pages</div>
-        <div class="service-desc">Your website is your #1 salesperson — open 24/7. We build clean, fast, mobile-first sites that turn visitors into paying customers.</div>
-        <ul class="service-features">
-          <li>3–6 page custom website</li>
-          <li>Mobile-friendly & fast-loading</li>
-          <li>Contact form + Google Maps embed</li>
-          <li>Basic SEO setup so you show up on Google</li>
-          <li>Connected to your domain & live on day one</li>
-        </ul>
-        <div class="service-price">From $500 · Live in 1–2 weeks</div>
-      </div>
-      <div class="service-card reveal reveal-delay-1">
-        <div class="service-icon-wrap">📊</div>
-        <div class="service-name">Dashboards & Client Portals</div>
-        <div class="service-desc">Stop losing clients, invoices, and updates across texts and emails. One clean portal where everything lives.</div>
-        <ul class="service-features">
-          <li>Secure client login</li>
-          <li>Project or order status tracking</li>
-          <li>File uploads & document sharing</li>
-          <li>Automated email notifications</li>
-          <li>Works on phone, tablet & desktop</li>
-        </ul>
-        <div class="service-price">From $800 · Fully custom</div>
-      </div>
-      <div class="service-card reveal reveal-delay-2">
-        <div class="service-icon-wrap">🤖</div>
-        <div class="service-name">AI-Powered Automations</div>
-        <div class="service-desc">Stop doing manually what a machine can do for you. We build AI tools that run in the background while you focus on the work you actually love.</div>
-        <ul class="service-features">
-          <li>Automated booking confirmations & reminders</li>
-          <li>AI follow-up emails after inquiries</li>
-          <li>Auto-generated reports & summaries</li>
-          <li>Lead capture & CRM integrations</li>
-          <li>Custom-built for your exact workflow</li>
-        </ul>
-        <div class="service-price">From $300 · Saves hours every week</div>
-      </div>
-      <div class="service-card reveal reveal-delay-3">
-        <div class="service-icon-wrap">🔗</div>
-        <div class="service-name">Client Onboarding Flows</div>
-        <div class="service-desc">First impressions stick. We build onboarding flows that make new clients feel like they hired a full agency — even when it's just you.</div>
-        <ul class="service-features">
-          <li>Branded intake & questionnaire forms</li>
-          <li>Automated welcome emails & next steps</li>
-          <li>Contract signing & deposit collection</li>
-          <li>Project kickoff timeline & checklist</li>
-          <li>Works with your existing tools</li>
-        </ul>
-        <div class="service-price">From $400 · Professional from day one</div>
+      <div class="report-card">
+        <div class="report-card-title">AI Insight</div>
+        <div style="font-size:.8rem;color:rgba(255,255,255,.6);line-height:1.6" id="ai-insight">Loading insight...</div>
       </div>
     </div>
-  </section>
 
-  <section id="how-it-works" class="section">
-    <div class="steps-header">
-      <div>
-        <span class="section-eyebrow">How it works</span>
-        <h2 class="section-heading">Simple from<br>start to launch</h2>
-      </div>
-      <p class="section-body">No confusing agency jargon. Just a clear, friendly process that gets you from idea to live in weeks — not months.</p>
-    </div>
-    <div class="steps-grid">
-      <div class="step-card reveal">
-        <div class="step-num">01</div>
-        <div class="step-title">Fill out our quick form</div>
-        <div class="step-desc">Tell us about your business and what you're looking to build. Takes 2 minutes. No long questionnaires, no sales calls you didn't ask for.</div>
-        <ul class="step-highlights">
-          <li>Quick project intake form</li>
-          <li>No commitment required</li>
-          <li>We respond within 24 hours</li>
-        </ul>
-      </div>
-      <div class="step-card reveal reveal-delay-1">
-        <div class="step-num">02</div>
-        <div class="step-title">Free 20-min discovery call</div>
-        <div class="step-desc">We hop on a quick call to understand your goals, your customers, and what success looks like for you. Then we send a fixed-price proposal — no hourly billing, no surprise invoices. Ever.</div>
-        <ul class="step-highlights">
-          <li>Free 20-minute discovery call</li>
-          <li>Fixed price — not hourly</li>
-          <li>50% upfront, 50% on delivery</li>
-        </ul>
-      </div>
-      <div class="step-card reveal reveal-delay-2">
-        <div class="step-num">03</div>
-        <div class="step-title">We design, build & preview</div>
-        <div class="step-desc">We get to work and send you a preview link before anything goes live. You give feedback, we refine. Most projects ship within 1–2 weeks. You're always in the loop.</div>
-        <ul class="step-highlights">
-          <li>Preview link before launch</li>
-          <li>Up to 2 rounds of revisions</li>
-          <li>Live in 1–2 weeks on average</li>
-        </ul>
-      </div>
-      <div class="step-card reveal reveal-delay-3">
-        <div class="step-num">04</div>
-        <div class="step-title">Launch day — and beyond</div>
-        <div class="step-desc">We flip the switch, walk you through everything, and hand over a simple guide so you're never stuck. Need tweaks or new features down the road? We're one message away — no retainer required.</div>
-        <ul class="step-highlights">
-          <li>Full handover with simple guide</li>
-          <li>30 days of post-launch support</li>
-          <li>No retainer required</li>
-        </ul>
+    <!-- CRM DEMO -->
+    <div class="demo-content" id="demo-crm">
+      <div class="demo-panel-title">Lead Capture & CRM</div>
+      <div class="demo-panel-sub">Every form submission automatically scored and added</div>
+      <table class="crm-table">
+        <thead><tr><th>Name</th><th>Source</th><th>Score</th><th>Status</th><th>Added</th></tr></thead>
+        <tbody id="crm-tbody">
+          <tr><td>Jamie Torres</td><td>Contact form</td><td><span class="crm-score score-hot">🔥 Hot</span></td><td><span class="crm-status"><span class="cs-dot" style="background:#E8651A"></span>Follow-up sent</span></td><td>2 min ago</td></tr>
+          <tr><td>Morgan Lee</td><td>Instagram</td><td><span class="crm-score score-warm">⚡ Warm</span></td><td><span class="crm-status"><span class="cs-dot" style="background:var(--gold)"></span>Awaiting reply</span></td><td>1 hr ago</td></tr>
+          <tr><td>Sam Patel</td><td>Google</td><td><span class="crm-score score-hot">🔥 Hot</span></td><td><span class="crm-status"><span class="cs-dot" style="background:var(--green)"></span>Booked</span></td><td>3 hr ago</td></tr>
+          <tr><td>Alex Kim</td><td>Referral</td><td><span class="crm-score score-warm">⚡ Warm</span></td><td><span class="crm-status"><span class="cs-dot" style="background:var(--gold)"></span>Awaiting reply</span></td><td>Yesterday</td></tr>
+          <tr><td>Riley Chen</td><td>Website</td><td><span class="crm-score score-cold">❄ Cold</span></td><td><span class="crm-status"><span class="cs-dot" style="background:rgba(255,255,255,.2)"></span>In sequence</span></td><td>2 days ago</td></tr>
+        </tbody>
+      </table>
+      <div class="demo-trigger-row" style="margin-top:1rem">
+        <button class="demo-trigger-btn" onclick="addCRMLead()">+ Simulate New Lead</button>
+        <span class="demo-trigger-note">Watch it appear in real time</span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="contact" class="section">
-    <div class="contact-left reveal">
-      <span class="section-eyebrow">Let's work together</span>
-      <h2 class="section-heading">Ready to get<br>started?</h2>
-      <p class="section-body">Tell us a little about your business and what you're looking to build. We'll be in touch within 24 hours.</p>
-      <div class="contact-promise">
-        <div class="promise-item"><span class="promise-dot"></span>Free 20-minute discovery call</div>
-        <div class="promise-item"><span class="promise-dot"></span>Fixed pricing — no surprise invoices</div>
-        <div class="promise-item"><span class="promise-dot"></span>Most projects live in 1–2 weeks</div>
-        <div class="promise-item"><span class="promise-dot"></span>Ongoing support after launch</div>
+<!-- PRICING -->
+<section id="pricing" class="section" style="background:var(--off)">
+  <div class="section-eyebrow">Simple pricing</div>
+  <h2 class="section-heading">One-time fee.<br><em>Zero monthly bills.</em></h2>
+  <p class="section-body">GoHighLevel starts at $97/mo and quickly hits $400–600/mo with real usage. We charge once. It runs forever.</p>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="pricing-name">Starter</div>
+      <div class="pricing-price">$300<span>/one-time</span></div>
+      <div class="pricing-desc">One automation, fully custom-built and live. Perfect for tackling your single biggest time drain first.</div>
+      <div class="pricing-features">
+        <div class="pf"><div class="pf-check">✓</div>1 custom automation</div>
+        <div class="pf"><div class="pf-check">✓</div>48-hour setup</div>
+        <div class="pf"><div class="pf-check">✓</div>Works with your existing tools</div>
+        <div class="pf"><div class="pf-check">✓</div>30 days of support</div>
+        <div class="pf"><div class="pf-check">✓</div>No recurring fees, ever</div>
       </div>
+      <a href="https://traviocreative.com#contact" class="pricing-cta pricing-cta-outline">Get started →</a>
     </div>
-    <div class="contact-form-wrap reveal reveal-delay-1">
-      <div class="form-title">Start a project →</div>
-      <form id="contactForm" action="https://formspree.io/f/xlgpgqzq" method="POST">
-      <div class="form-row">
-        <div class="form-group"><label>First Name</label><input type="text" name="firstName" placeholder="Maria" required /></div>
-        <div class="form-group"><label>Last Name</label><input type="text" name="lastName" placeholder="Santos" /></div>
+    <div class="pricing-card featured reveal" style="transition-delay:.1s">
+      <div class="pricing-badge">Best value</div>
+      <div class="pricing-name" style="color:var(--mist)">Full Stack</div>
+      <div class="pricing-price" style="color:white">$999<span style="color:var(--mist)">/one-time</span></div>
+      <div class="pricing-desc" style="color:var(--mist)">All four automations. Your entire back-office on autopilot — for less than 2 months of GoHighLevel.</div>
+      <div class="pricing-features">
+        <div class="pf" style="color:rgba(255,255,255,.8)"><div class="pf-check">✓</div>All 4 automations</div>
+        <div class="pf" style="color:rgba(255,255,255,.8)"><div class="pf-check">✓</div>Priority 24hr setup</div>
+        <div class="pf" style="color:rgba(255,255,255,.8)"><div class="pf-check">✓</div>Works with all your existing tools</div>
+        <div class="pf" style="color:rgba(255,255,255,.8)"><div class="pf-check">✓</div>60 days of support + tweaks</div>
+        <div class="pf" style="color:rgba(255,255,255,.8)"><div class="pf-check">✓</div>Monthly check-in call</div>
+        <div class="pf" style="color:rgba(255,255,255,.8)"><div class="pf-check">✓</div>Zero monthly fees, ever</div>
       </div>
-      <div class="form-group"><label>Business Name</label><input type="text" name="businessName" placeholder="Santos Salon" /></div>
-      <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="hello@yourbusiness.com" required /></div>
-      <div class="form-group">
-        <label>What do you need?</label>
-        <select name="service">
-          <option value="" disabled selected>Select a service…</option>
-          <option>Website or Landing Page</option>
-          <option>Dashboard or Client Portal</option>
-          <option>AI Automation</option>
-          <option>Client Onboarding Flow</option>
-          <option>Not sure yet — let's talk</option>
-        </select>
+      <a href="https://traviocreative.com#contact" class="pricing-cta pricing-cta-solid">Get the full stack →</a>
+    </div>
+    <div class="pricing-card reveal" style="transition-delay:.2s">
+      <div class="pricing-name">Automation Care</div>
+      <div class="pricing-price">$99<span>/mo</span></div>
+      <div class="pricing-desc">Already have automations running? Keep them sharp. New workflows, tweaks, monitoring, and a human to call when something changes.</div>
+      <div class="pricing-features">
+        <div class="pf"><div class="pf-check">✓</div>1 new automation/mo</div>
+        <div class="pf"><div class="pf-check">✓</div>Unlimited small tweaks</div>
+        <div class="pf"><div class="pf-check">✓</div>Priority response</div>
+        <div class="pf"><div class="pf-check">✓</div>Monthly strategy call</div>
       </div>
-      <div class="form-group"><label>Tell us about your project</label><textarea name="message" placeholder="What does your business do? What problem are you trying to solve?"></textarea></div>
-      <button type="submit" class="form-submit" id="submitBtn">Send my request →</button>
-      <p class="form-note" id="formNote">No spam, ever. We respond within 1 business day.</p>
-      </form>
+      <a href="https://traviocreative.com#contact" class="pricing-cta pricing-cta-outline">Add ongoing care →</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <footer>
-    <div>
-      <a href="#" class="footer-logo">travio<em>.</em>creative</a>
-      <div class="footer-family">A proud member of The Amico Group</div>
-    </div>
-    <div>
-      <div class="footer-copy"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f79f929b9b98b7838596819e9894859296839e8192d994989a">[email&#160;protected]</a></div>
-      <div class="footer-copy" style="margin-top:0.3rem">© 2026 Travio Creative · New York</div>
-    </div>
-  </footer>
+<!-- CTA -->
+<section id="cta">
+  <h2>Pay once.<br><em>Runs forever.</em></h2>
+  <p>No subscriptions. No Zapier to figure out. No learning curve. Just your automations, live in 48 hours.</p>
+  <a href="https://traviocreative.com#contact" class="cta-btn-white">Book a free 30-minute call →</a>
+</section>
 
-  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">travio<span>.</span>creative</div>
+  <div class="footer-copy">AI Automations spec · Built by Travio Creative</div>
+  <a href="https://traviocreative.com" class="footer-link">traviocreative.com →</a>
+</footer>
 
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// ── TICKER ──
+const tickerEvents = [
+  {icon:'📧',cls:'ti-green',lbl:'tc-green',label:'Confirmation sent',text:'Booking confirmed for Jamie T. — Tuesday Apr 15 @ 2pm'},
+  {icon:'🤖',cls:'ti-gold',lbl:'tc-gold',label:'AI follow-up',text:'Personalized reply sent to morgan@email.com in 2 min 14s'},
+  {icon:'🎯',cls:'ti-blue',lbl:'tc-blue',label:'Lead captured',text:'New hot lead from contact form — Sam P., cleaning inquiry'},
+  {icon:'📊',cls:'ti-green',lbl:'tc-green',label:'Report generated',text:'Weekly summary delivered — 24 bookings, $3,840 revenue'},
+  {icon:'📧',cls:'ti-gold',lbl:'tc-gold',label:'Reminder sent',text:'48hr reminder to alex@email.com — appointment tomorrow'},
+  {icon:'🤖',cls:'ti-gold',lbl:'tc-gold',label:'AI follow-up',text:'Inquiry from Riley C. answered — quote + availability sent'},
+  {icon:'🎯',cls:'ti-blue',lbl:'tc-blue',label:'Lead scored',text:'Morgan L. moved to Warm — opened email 3×, clicked pricing'},
+  {icon:'📧',cls:'ti-green',lbl:'tc-green',label:'Confirmation sent',text:'New booking confirmed — Casey M., deep clean, Apr 18'},
+];
 
+let tickerIdx = 0, sent = 0, leads = 0, hours = 0;
+const feed = document.getElementById('ticker-feed');
 
+function addTickerItem(){
+  const e = tickerEvents[tickerIdx % tickerEvents.length];
+  tickerIdx++;
+  const item = document.createElement('div');
+  item.className = 'ticker-item';
+  item.style.animationDelay = '0s';
+  item.innerHTML = `<div class="ticker-icon ${e.cls}">${e.icon}</div><div class="ticker-content"><div class="ticker-label ${e.lbl}">${e.label}</div><div class="ticker-text">${e.text}</div><div class="ticker-time">Just now</div></div>`;
+  feed.insertBefore(item, feed.firstChild);
+  if(feed.children.length > 5) feed.removeChild(feed.lastChild);
+  // update counters
+  if(e.label.includes('Confirmation') || e.label.includes('Reminder')){ sent++; document.getElementById('tc-sent').textContent = sent; }
+  if(e.label.includes('Lead')){ leads++; document.getElementById('tc-leads').textContent = leads; }
+  hours = Math.round((sent * 0.08 + leads * 0.05) * 10) / 10;
+  document.getElementById('tc-hours').textContent = hours.toFixed(1);
+  document.getElementById('tc-rate').textContent = Math.floor(62 + Math.random()*12) + '%';
+}
 
-    // Formspree form submission
-    const form = document.getElementById('contactForm');
-    const submitBtn = document.getElementById('submitBtn');
-    const formNote = document.getElementById('formNote');
-    if (form) {
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        submitBtn.textContent = 'Sending…';
-        submitBtn.disabled = true;
-        const data = new FormData(form);
-        const res = await fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
-        if (res.ok) {
-          form.innerHTML = `<div style="text-align:center;padding:2rem 0"><div style="font-size:2rem;margin-bottom:1rem">✅</div><div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.2rem;color:var(--charcoal)">Message sent!</div><p style="color:var(--warm-grey);margin-top:0.5rem;font-size:0.9rem">We'll be in touch within 24 hours.</p></div>`;
-        } else {
-          submitBtn.textContent = 'Send my request →';
-          submitBtn.disabled = false;
-          formNote.textContent = 'Something went wrong. Please email us at hello@traviocreative.com';
-          formNote.style.color = 'red';
-        }
-      });
-    }
+// Seed initial items
+for(let i=0;i<4;i++) setTimeout(()=>addTickerItem(), i*300);
+setInterval(addTickerItem, 3200);
 
-    );
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    </script>
+// ── DEMO PANEL SWITCHING ──
+function switchDemo(id, el){
+  document.querySelectorAll('.demo-content').forEach(d=>d.classList.remove('active'));
+  document.querySelectorAll('.demo-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('demo-'+id).classList.add('active');
+  el.classList.add('active');
+  if(id==='report') animateReport();
+}
+
+// ── BOOKING REMINDER ──
+function triggerBookingReminder(){
+  const body = document.getElementById('booking-email-body');
+  body.style.opacity='0';
+  setTimeout(()=>{
+    body.innerHTML = `<strong>Hi Jamie,</strong><br><br>
+    Just a friendly reminder — your appointment is <strong>tomorrow!</strong><br><br>
+    <div class="email-highlight">📅 Tuesday, April 15 at 2:00pm<br>📍 Your Business · 123 Main St<br>⏱ 60 minutes · Deep Clean Service</div>
+    <br>Need to reschedule? <span style="color:var(--gold2)">Click here →</span><br><br>
+    See you tomorrow! 👋<br><strong>The Team</strong>`;
+    body.style.transition='opacity .4s';
+    body.style.opacity='1';
+  }, 300);
+}
+
+// ── AI FOLLOW-UP ──
+async function generateFollowUp(){
+  const inquiry = document.getElementById('inquiry-input').value.trim();
+  if(!inquiry) return;
+  const out = document.getElementById('followup-output');
+  out.style.color='rgba(255,255,255,.4)';
+  out.style.fontStyle='italic';
+  out.textContent = 'AI is writing your reply...';
+
+  const systemPrompt = "You are writing a friendly, warm, professional follow-up email reply for a small business owner. Keep it concise (3-4 short paragraphs), personalized to what the customer asked, enthusiastic but not salesy, and end with a clear next step. Sign off as 'The Team'. Do not use subject line, just the body.";
+
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        model:'claude-sonnet-4-20250514',
+        max_tokens:300,
+        system: systemPrompt,
+        messages:[{role:'user',content:'Write a reply to this inquiry: ' + inquiry}]
+      })
+    });
+    const data = await res.json();
+    const text = data.content?.[0]?.text || getFallbackReply(inquiry);
+    out.style.fontStyle='normal';
+    out.style.color='rgba(255,255,255,.8)';
+    out.textContent = text;
+  } catch(e) {
+    out.style.fontStyle='normal';
+    out.style.color='rgba(255,255,255,.8)';
+    out.textContent = getFallbackReply(inquiry);
+  }
+}
+
+function getFallbackReply(inquiry){
+  return `Hi there!
+
+Thanks so much for reaching out — we'd love to help! Based on what you've shared, it sounds like we'd be a great fit.
+
+We do offer recurring services and can absolutely accommodate pets — it's something we deal with all the time. For a 3-bedroom home, our recurring deep clean starts at $180 and we typically come weekly or biweekly depending on your preference.
+
+The best next step would be a quick 10-minute call so we can get you an exact quote and find a time that works. Would any of these slots work for you?
+
+The Team`;
+}
+
+// ── REPORT ANIMATION ──
+function animateReport(){
+  const targets = [{id:'r-bookings',val:'24',delay:0},{id:'r-revenue',val:'$3,840',delay:200},{id:'r-noshows',val:'8%',delay:400}];
+  targets.forEach(t=>{ setTimeout(()=>{ document.getElementById(t.id).textContent=t.val; },t.delay); });
+  document.getElementById('ai-insight').textContent = "📈 Bookings up 18% vs last week. Friday is your busiest day — consider adding a 5pm slot. 3 customers haven't rebooked in 30+ days — a win-back email could recover ~$420.";
+}
+setTimeout(animateReport, 400);
+
+// ── CRM LEAD ──
+const newLeads = [
+  {name:'Drew Santos',source:'Facebook',score:'🔥 Hot',scoreClass:'score-hot',status:'Follow-up sent',dot:'#E8651A'},
+  {name:'Casey Flynn',source:'Contact form',score:'⚡ Warm',scoreClass:'score-warm',status:'Awaiting reply',dot:'var(--gold)'},
+  {name:'Jordan Wu',source:'Google',score:'🔥 Hot',scoreClass:'score-hot',status:'Follow-up sent',dot:'#E8651A'},
+];
+let leadIdx = 0;
+function addCRMLead(){
+  const l = newLeads[leadIdx % newLeads.length]; leadIdx++;
+  const tbody = document.getElementById('crm-tbody');
+  const row = document.createElement('tr');
+  row.style.animation='slideIn .4s ease forwards';
+  row.innerHTML = `<td>${l.name}</td><td>${l.source}</td><td><span class="crm-score ${l.scoreClass}">${l.score}</span></td><td><span class="crm-status"><span class="cs-dot" style="background:${l.dot}"></span>${l.status}</span></td><td>Just now</td>`;
+  tbody.insertBefore(row, tbody.firstChild);
+  if(tbody.children.length > 8) tbody.removeChild(tbody.lastChild);
+}
+
+// ── REVEAL ON SCROLL ──
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
+},{threshold:0.05,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+// Also trigger any already in view
+setTimeout(()=>{
+  document.querySelectorAll('.reveal').forEach(el=>{
+    const r = el.getBoundingClientRect();
+    if(r.top < window.innerHeight) el.classList.add('in');
+  });
+},100);
+
+</script>
 </body>
 </html>
